@@ -1,0 +1,282 @@
+,Keyword,Normalized Keyword,Topic Name,Topic ID,Started Timestamp,Volume,Volume Growth %,Is Finished,Geography
+0,bangladesh women vs india women,bangladesh women vs india women,['Sports'],[17],[1761471600],1000000,1000,False,IN
+1,where to watch real madrid vs fc barcelona,where to watch real madrid vs fc barcelona,['Sports'],[17],[1761484200],500000,1000,False,IN
+2,new zealand women vs england women,new zealand women vs england women,['Sports'],[17],[1761456600],1000000,1000,False,IN
+3,brentford vs liverpool,brentford vs liverpool,['Sports'],[17],[1761415200],100000,1000,False,IN
+4,united states vs nepal,united states vs nepal,['Sports'],[17],[1761456600],100000,1000,False,IN
+5,zakary foulkes,zakary foulkes,['Sports'],[17],[1761439800],200000,1000,False,IN
+6,aston villa vs man city,aston villa vs man city,['Sports'],[17],[1761483600],50000,1000,False,IN
+7,real madrid,real madrid,['Sports'],[17],[1761491400],100000,1000,False,IN
+8,radha yadav,radha yadav,['Sports'],[17],[1761468600],50000,1000,False,IN
+9,arsenal vs crystal palace,arsenal vs crystal palace,['Sports'],[17],[1761483600],50000,1000,False,IN
+10,goa vs jamshedpur,goa vs jamshedpur,['Sports'],[17],[1761484200],50000,1000,False,IN
+11,everton vs tottenham,everton vs tottenham,['Sports'],[17],[1761493200],10000,1000,False,IN
+12,uma chetry,uma chetry,['Sports'],[17],[1761468000],20000,1000,False,IN
+13,बांग्लादेश महिला बनाम भारतीय महिला,बागलादश महिला बनाम भारतीय महिला,['Sports'],[17],[1761471600],20000,1000,False,IN
+14,barcelona,barcelona,['Sports'],[17],[1761492000],20000,1000,False,IN
+15,कल का मौसम,कल का मौसम,['Climate'],[20],[1761492000],500000,50,True,IN
+16,67 emote clash royale emote,67 emote clash royale emote,"['Games', 'Technology']","[6, 18]",[1761471000],10000,1000,False,IN
+17,kane williamson,kane williamson,['Sports'],[17],[1761439200],50000,1000,False,IN
+18,kharna,kharna,['Hobbies and Leisure'],[8],[1761438600],20000,300,False,IN
+19,rm vs barca,rm vs barca,['Sports'],[17],[1761486600],5000,900,False,IN
+20,upcoming mahindra xuv700 rivals,upcoming mahindra xuv700 rivals,"['Autos and Vehicles', 'Shopping']","[1, 16]",[1761473400],5000,500,False,IN
+21,nhpc je admit card,nhpc je admit card,"['Jobs and Education', 'Law and Government']","[9, 10]",[1761462600],10000,500,False,IN
+22,telugu titans,telugu titans,['Sports'],[17],[1761494400],20000,300,False,IN
+23,silver gold rates,silver gold rates,['Business and Finance'],[3],[1761488400],20000,1000,False,IN
+24,yalla shoot live,yalla shoot live,['Sports'],[17],[1761490800],5000,1000,False,IN
+25,charlie javice legal fees,charlie javice legal fees,['Law and Government'],[10],[1761469200],10000,400,False,IN
+26,pedri,pedri,['Sports'],[17],[1761489600],2000,500,False,IN
+27,kabaddi live,kabaddi live,['Sports'],[17],[1761493200],20000,75,False,IN
+28,cyclone in andhra pradesh,cyclone in andhra pradesh,['Climate'],[20],[1761482400],20000,100,False,IN
+29,bournemouth vs nottm forest,bournemouth vs nottm forest,['Sports'],[17],[1761484200],5000,800,False,IN
+30,harmeet singh,harmeet singh,"['Politics', 'Law and Government']","[14, 10]",[1761457800],5000,400,False,IN
+31,school holidays,school holidays,['Hobbies and Leisure'],[8],[1761495600],5000,1000,False,IN
+32,álvaro carreras,alvaro carreras,['Sports'],[17],[1761488400],5000,600,False,IN
+33,kabaddi,kabaddi,['Sports'],[17],[1761495000],20000,50,False,IN
+34,dean huijsen,dean huijsen,['Sports'],[17],[1761489000],2000,300,False,IN
+35,fermín lópez,fermin lopez,"['Sports', 'Entertainment']","[17, 4]",[1761493800],5000,1000,False,IN
+36,ferran torres,ferran torres,['Sports'],[17],[1761489000],2000,200,False,IN
+37,roony bardghji,roony bardghji,['Sports'],[17],[1761498000],1000,800,False,IN
+38,sassuolo vs roma,sassuolo vs roma,['Sports'],[17],[1761484200],2000,200,False,IN
+39,wojciech szczęsny,wojciech szczesny,['Sports'],[17],[1761489000],2000,200,False,IN
+40,salman khan,salman khan,['Entertainment'],[4],[1761475800],5000,100,False,IN
+41,rupali ganguly,rupali ganguly,['Entertainment'],[4],[1761466800],5000,75,False,IN
+42,marufa akter,marufa akter,"['Sports', 'Entertainment']","[17, 4]",[1761474000],5000,500,False,IN
+43,anees bazmee,anees bazmee,['Entertainment'],[4],[1761489600],1000,200,False,IN
+44,danni wyatt-hodge,danni wyatt-hodge,['Sports'],[17],[1761456600],5000,200,False,IN
+45,mumbai weather,mumbai weather,['Climate'],[20],[1761474000],5000,200,False,IN
+46,arda güler,arda guler,['Sports'],[17],[1761490800],1000,200,False,IN
+47,real madrid match,real madrid match,['Sports'],[17],[1761492600],2000,300,False,IN
+48,osasuna vs celta vigo,osasuna vs celta vigo,['Sports'],[17],[1761496800],1000,500,False,IN
+49,thibaut courtois,thibaut courtois,['Sports'],[17],[1761490200],1000,200,False,IN
+50,yuzvendra chahal,yuzvendra chahal,"['Entertainment', 'Sports']","[4, 17]",[1761443400],5000,200,False,IN
+51,bigg boss 19,bigg boss 19,['Entertainment'],[4],[1761499200],5000,50,False,IN
+52,khawaja asif,khawaja asif,['Other'],[11],[1761465000],2000,100,False,IN
+53,vinícius júnior,vinicius junior,['Sports'],[17],[1761490800],1000,100,False,IN
+54,mika singh,mika singh,['Entertainment'],[4],[1761493200],1000,300,False,IN
+55,fotmob,fotmob,['Sports'],[17],[1761490200],1000,200,False,IN
+56,marc casadó,marc casado,['Sports'],[17],[1761497400],500,400,False,IN
+57,fnatic,fnatic,['Games'],[6],[1761489600],1000,100,False,IN
+58,dazn,dazn,['Sports'],[17],[1761488400],2000,400,False,IN
+59,marcus rashford,marcus rashford,['Sports'],[17],[1761491400],2000,200,False,IN
+60,jannik sinner,jannik sinner,['Sports'],[17],[1761484200],10000,1000,True,IN
+61,laliga games,laliga games,['Sports'],[17],[1761490800],1000,100,False,IN
+62,it welcome to derry,it welcome to derry,['Entertainment'],[4],[1761430200],2000,50,False,IN
+63,tata sierra,tata sierra,"['Autos and Vehicles', 'Shopping']","[1, 16]",[1761481200],1000,50,False,IN
+64,brahim díaz,brahim diaz,['Sports'],[17],[1761496800],500,300,False,IN
+65,pau cubarsí,pau cubarsi,['Sports'],[17],[1761489600],1000,100,False,IN
+66,yashoda medicity,yashoda medicity,['Law and Government'],[10],[1761462600],2000,50,False,IN
+67,trent alexander-arnold,trent alexander-arnold,['Sports'],[17],[1761490200],1000,100,False,IN
+68,rodrygo,rodrygo,['Sports'],[17],[1761497400],500,200,False,IN
+69,asean,asean,"['Politics', 'Law and Government']","[14, 10]",[1761474000],2000,75,False,IN
+70,football match today,football match today,['Sports'],[17],[1761490800],1000,100,False,IN
+71,fiorentina vs bologna,fiorentina vs bologna,['Sports'],[17],[1761495000],500,100,False,IN
+72,lewandowski,lewandowski,['Sports'],[17],[1761493200],500,100,False,IN
+73,wolves vs burnley,wolves vs burnley,['Sports'],[17],[1761484200],5000,500,True,IN
+74,raphinha,raphinha,['Sports'],[17],[1761494400],500,100,False,IN
+75,revenge,revenge,['Sports'],[17],[1761468600],1000,50,False,IN
+76,न्यूजीलैंड महिला बनाम इंग्लैंड महिला,नयजीलड महिला बनाम इगलड महिला,['Sports'],[17],[1761456600],10000,700,True,IN
+77,dani ceballos,dani ceballos,['Sports'],[17],[1761498600],500,100,False,IN
+78,sir,sir,"['Politics', 'Law and Government']","[14, 10]",[1761444600],2000,100,False,IN
+79,eric garcía,eric garcia,['Sports'],[17],[1761489000],1000,100,False,IN
+80,idli kadai,idli kadai,['Entertainment'],[4],[1761483600],1000,75,False,IN
+81,bigg boss malayalam season 7,bigg boss malayalam season 7,['Entertainment'],[4],[1761496200],500,75,False,IN
+82,manchester united premier league,manchester united premier league,['Sports'],[17],[1761489600],5000,100,False,IN
+83,dani carvajal,dani carvajal,['Sports'],[17],[1761498600],200,100,False,IN
+84,sonakshi sinha,sonakshi sinha,"['Entertainment', 'Health']","[4, 7]",[1761495600],1000,300,True,IN
+85,nicki nicole,nicki nicole,['Entertainment'],[4],[1761498000],200,100,False,IN
+86,mumbai vs chhattisgarh,mumbai vs chhattisgarh,['Sports'],[17],[1761453000],10000,700,True,IN
+87,sobhana mostary,sobhana mostary,['Sports'],[17],[1761480600],5000,900,True,IN
+88,mallorca vs levante,mallorca vs levante,['Sports'],[17],[1761480600],2000,300,True,IN
+89,luke wood,luke wood,['Sports'],[17],[1761439200],10000,1000,True,IN
+90,mp police admit card,mp police admit card,"['Jobs and Education', 'Law and Government']","[9, 10]",[1761443400],5000,200,True,IN
+91,laughter chefs season 3,laughter chefs season 3,['Entertainment'],[4],[1761491400],500,50,False,IN
+92,epic,epic,['Entertainment'],[4],[1761489600],1000,200,True,IN
+93,vladimir putin,vladimir putin,['Law and Government'],[10],[1761496200],500,50,False,IN
+94,streameast,streameast,['Sports'],[17],[1761491400],1000,200,True,IN
+95,इंगलैंड बनाम न्यूजीलैंड,इगलड बनाम नयजीलड,['Sports'],[17],[1761439200],20000,1000,True,IN
+96,ronald araújo,ronald araujo,['Sports'],[17],[1761497400],200,75,False,IN
+97,sudheer babu,sudheer babu,['Entertainment'],[4],[1761495600],1000,100,True,IN
+98,dude tamil movie,dude tamil movie,['Entertainment'],[4],[1761473400],2000,200,True,IN
+99,hansi flick,hansi flick,['Sports'],[17],[1761498000],200,50,False,IN
+100,mexican gp,mexican gp,['Sports'],[17],[1761498000],2000,50,False,IN
+101,bengal vs gujarat,bengal vs gujarat,['Sports'],[17],[1761453600],5000,500,True,IN
+102,navjot singh sidhu,navjot singh sidhu,['Sports'],[17],[1761495600],500,300,True,IN
+103,jamnagar,jamnagar,['Entertainment'],[4],[1761480000],2000,100,True,IN
+104,sm26,sm26,['Games'],[6],[1761472800],2000,200,True,IN
+105,alexander zverev,alexander zverev,['Sports'],[17],[1761484800],2000,200,True,IN
+106,sidharth malhotra,sidharth malhotra,['Entertainment'],[4],[1761499800],200,75,False,IN
+107,randal kolo muani,randal kolo muani,['Sports'],[17],[1761499800],200,50,False,IN
+108,jules koundé,jules kounde,['Sports'],[17],[1761490800],500,50,False,IN
+109,endrick,endrick,['Sports'],[17],[1761498600],200,50,False,IN
+110,fabrizio romano,fabrizio romano,['Sports'],[17],[1761467400],2000,300,True,IN
+111,मेहंदी का डिजाइन,महदी का डिजाइन,['Other'],[11],[1761490200],1000,100,True,IN
+112,હવામાન,હવામાન,['Other'],[11],[1761441000],20000,100,True,IN
+113,gavi,gavi,['Sports'],[17],[1761499800],200,50,False,IN
+114,daily horoscope today,daily horoscope today,['Other'],[11],[1761460200],5000,500,True,IN
+115,benfica vs arouca,benfica vs arouca,['Sports'],[17],[1761418200],5000,500,True,IN
+116,esports,esports,['Games'],[6],[1761491400],500,100,True,IN
+117,ramya moksha,ramya moksha,['Entertainment'],[4],[1761496800],200,100,True,IN
+118,galatasaray vs göztepe,galatasaray vs goztepe,['Sports'],[17],[1761484800],1000,100,True,IN
+119,shubham ranjane,shubham ranjane,['Sports'],[17],[1761459000],2000,100,True,IN
+120,aibe,aibe,"['Jobs and Education', 'Law and Government']","[9, 10]",[1761481200],2000,50,True,IN
+121,saudi pro league,saudi pro league,['Sports'],[17],[1761419400],20000,1000,True,IN
+122,shreyas iyer injury,shreyas iyer injury,['Sports'],[17],[1761486600],1000,50,True,IN
+123,valencia vs villarreal,valencia vs villarreal,['Sports'],[17],[1761416400],5000,500,True,IN
+124,साप्ताहिक राशिफल 26 अक्टूबर,सापताहिक राशिफल 26 अकटबर,['Entertainment'],[4],[1761436800],2000,100,True,IN
+125,gen v,gen v,['Entertainment'],[4],[1761466200],2000,100,True,IN
+126,nothing os 4.0,nothing os 4.0,['Technology'],[18],[1761479400],1000,200,True,IN
+127,वीडियो,वीडियो,['Entertainment'],[4],[1761470400],2000,100,True,IN
+128,jadon sancho,jadon sancho,['Sports'],[17],[1761489000],500,100,True,IN
+129,saudi arabia,saudi arabia,['Law and Government'],[10],[1761450600],2000,200,True,IN
+130,losc vs metz,losc vs metz,['Sports'],[17],[1761486000],1000,75,True,IN
+131,premier league standings,premier league standings,['Sports'],[17],[1761417000],5000,100,True,IN
+132,shehnaaz gill,shehnaaz gill,['Entertainment'],[4],[1761494400],500,50,True,IN
+133,queen sirikit thailand,queen sirikit thailand,['Law and Government'],[10],[1761493800],500,100,True,IN
+134,guru nanak jayanti 2025,guru nanak jayanti 2025,['Other'],[11],[1761482400],1000,50,True,IN
+135,bengaluru,bengaluru,['Politics'],[14],[1761421800],2000,200,True,IN
+136,2026 hyundai venue facelift,2026 hyundai venue facelift,['Autos and Vehicles'],[1],[1761417000],5000,200,True,IN
+137,torino vs genoa,torino vs genoa,['Sports'],[17],[1761475800],1000,100,True,IN
+138,pluto tv,pluto tv,['Entertainment'],[4],[1761492000],500,75,True,IN
+139,bigg boss 9 telugu elimination today,bigg boss 9 telugu elimination today,['Entertainment'],[4],[1761495600],200,75,True,IN
+140,jos buttler,jos buttler,"['Entertainment', 'Sports']","[4, 17]",[1761440400],2000,800,True,IN
+141,kill,kill,['Law and Government'],[10],[1761491400],500,75,True,IN
+142,bein sports,bein sports,['Sports'],[17],[1761492000],500,75,True,IN
+143,lens vs marseille,lens vs marseille,['Sports'],[17],[1761416400],2000,400,True,IN
+144,mehdi,mehdi,['Politics'],[14],[1761492000],500,50,True,IN
+145,capricorn horoscope today,capricorn horoscope today,['Other'],[11],[1761473400],1000,400,True,IN
+146,ramya krishnan,ramya krishnan,['Entertainment'],[4],[1761492600],500,100,True,IN
+147,ottplay,ottplay,['Entertainment'],[4],[1761491400],500,200,True,IN
+148,emiliano martínez,emiliano martinez,['Sports'],[17],[1761487200],500,75,True,IN
+149,ciryl gane,ciryl gane,['Sports'],[17],[1761417600],5000,200,True,IN
+150,chhath geet,chhath geet,['Entertainment'],[4],[1761432000],2000,100,True,IN
+151,epl,epl,['Sports'],[17],[1761418800],10000,100,True,IN
+152,eduardo camavinga,eduardo camavinga,['Sports'],[17],[1761490800],500,50,True,IN
+153,आज का मौसम,आज का मौसम,['Climate'],[20],[1761440400],5000,100,True,IN
+154,gold crash today,gold crash today,['Business and Finance'],[3],[1761419400],5000,1000,True,IN
+155,weather forecast,weather forecast,['Climate'],[20],[1761480000],1000,100,True,IN
+156,today gold prices,today gold prices,['Business and Finance'],[3],[1761432000],2000,500,True,IN
+157,sam curran,sam curran,['Sports'],[17],[1761441000],2000,700,True,IN
+158,pakistan cricket news,pakistan cricket news,['Sports'],[17],[1761449400],2000,100,True,IN
+159,मौसम की जानकारी,मौसम की जानकारी,['Climate'],[20],[1761439200],2000,100,True,IN
+160,eredivisie,eredivisie,['Sports'],[17],[1761478800],500,75,True,IN
+161,pune,pune,['Other'],[11],[1761428400],2000,50,True,IN
+162,satellite images,satellite images,"['Politics', 'Law and Government']","[14, 10]",[1761437400],1000,75,True,IN
+163,weekly horoscope virgo,weekly horoscope virgo,['Other'],[11],[1761490200],500,50,True,IN
+164,moon,moon,"['Science', 'Health']","[15, 7]",[1761486000],500,75,True,IN
+165,cremonese vs atalanta,cremonese vs atalanta,['Sports'],[17],[1761416400],1000,100,True,IN
+166,umar nurmagomedov,umar nurmagomedov,['Sports'],[17],[1761417000],1000,300,True,IN
+167,aries horoscope today,aries horoscope today,['Other'],[11],[1761456000],2000,300,True,IN
+168,fubotv,fubotv,['Business and Finance'],[3],[1761493200],200,75,True,IN
+169,hrithik roshan,hrithik roshan,['Entertainment'],[4],[1761460800],1000,100,True,IN
+170,goa weather,goa weather,['Other'],[11],[1761476400],500,50,True,IN
+171,interstellar object 3i atlas,interstellar object 3i atlas,['Science'],[15],[1761426000],2000,900,True,IN
+172,prime volleyball,prime volleyball,['Sports'],[17],[1761489600],200,75,True,IN
+173,australia cricket team,australia cricket team,['Sports'],[17],[1761465600],1000,100,True,IN
+174,labh pancham muhurat,labh pancham muhurat,['Hobbies and Leisure'],[8],[1761445800],1000,100,True,IN
+175,surat,surat,['Business and Finance'],[3],[1761480600],500,50,True,IN
+176,feyenoord vs psv,feyenoord vs psv,['Sports'],[17],[1761483600],500,50,True,IN
+177,nuggets vs suns,nuggets vs suns,['Sports'],[17],[1761445200],1000,100,True,IN
+178,eric schmidt,eric schmidt,['Business and Finance'],[3],[1761447600],1000,100,True,IN
+179,whether,whether,['Politics'],[14],[1761443400],1000,75,True,IN
+180,raúl asencio,raul asencio,['Sports'],[17],[1761490800],200,100,True,IN
+181,mann ki baat,mann ki baat,['Politics'],[14],[1761456000],1000,100,True,IN
+182,pl,pl,['Politics'],[14],[1761424200],2000,200,True,IN
+183,alexander volkov,alexander volkov,['Sports'],[17],[1761416400],2000,300,True,IN
+184,roi roi binale movie ticket booking,roi roi binale movie ticket booking,['Entertainment'],[4],[1761487800],200,50,True,IN
+185,kaoru mitoma,kaoru mitoma,['Sports'],[17],[1761450600],500,100,True,IN
+186,cruz azul vs monterrey,cruz azul vs monterrey,['Sports'],[17],[1761448200],1000,100,True,IN
+187,वेदर,वदर,['Climate'],[20],[1761439200],1000,200,True,IN
+188,mario bautista,mario bautista,['Sports'],[17],[1761416400],1000,200,True,IN
+189,boom,boom,['Other'],[11],[1761489600],200,50,True,IN
+190,latvia,latvia,"['Business and Finance', 'Law and Government']","[3, 10]",[1761452400],500,50,True,IN
+191,bihar si,bihar si,"['Jobs and Education', 'Law and Government']","[9, 10]",[1761486600],200,50,True,IN
+192,box office collection kantara chapter 1,box office collection kantara chapter 1,['Entertainment'],[4],[1761461400],1000,500,True,IN
+193,lokah chapter 1 movie,lokah chapter 1 movie,['Entertainment'],[4],[1761469800],500,200,True,IN
+194,samay raina,samay raina,['Entertainment'],[4],[1761463800],500,50,True,IN
+195,virna jandiroba,virna jandiroba,['Sports'],[17],[1761419400],1000,400,True,IN
+196,हैरी ब्रूक,हरी बरक,['Sports'],[17],[1761448200],500,100,True,IN
+197,mlb,mlb,['Sports'],[17],[1761441000],500,100,True,IN
+198,antwerp vs club brugge,antwerp vs club brugge,['Sports'],[17],[1761483000],200,75,True,IN
+199,auqib nabi,auqib nabi,['Sports'],[17],[1761480000],500,50,True,IN
+200,fc bayern munich,fc bayern munich,['Sports'],[17],[1761452400],500,100,True,IN
+201,caoimhin kelleher,caoimhin kelleher,['Sports'],[17],[1761420000],500,300,True,IN
+202,jordan henderson,jordan henderson,['Sports'],[17],[1761419400],500,200,True,IN
+203,bhojpuri chhath puja,bhojpuri chhath puja,['Entertainment'],[4],[1761446400],500,50,True,IN
+204,crypto exchange binance,crypto exchange binance,['Business and Finance'],[3],[1761445800],500,600,True,IN
+205,pm kisan 21st installment date,pm kisan 21st installment date,['Law and Government'],[10],[1761435600],200,75,True,IN
+206,mizoram,mizoram,['Other'],[11],[1761450600],500,50,True,IN
+207,mexico city grand prix,mexico city grand prix,['Sports'],[17],[1761452400],500,75,True,IN
+208,mpsc,mpsc,['Law and Government'],[10],[1761454200],500,100,True,IN
+209,mizkif,mizkif,['Entertainment'],[4],[1761447600],500,50,True,IN
+210,colleen hoover regretting you,colleen hoover regretting you,['Entertainment'],[4],[1761460800],200,100,True,IN
+211,blue jays vs dodgers,blue jays vs dodgers,['Sports'],[17],[1761438600],200,75,True,IN
+212,rush,rush,['Sports'],[17],[1761450600],200,50,True,IN
+213,dango ouattara,dango ouattara,['Sports'],[17],[1761420000],500,300,True,IN
+214,क्या आज बारिश होगी?,कया आज बारिश होगी?,['Climate'],[20],[1761438600],200,100,True,IN
+215,bigg boss 19,bigg boss 19,['Entertainment'],[4],[1761416400],1000,50,True,IN
+216,aleksandar rakić,aleksandar rakic,['Sports'],[17],[1761415800],500,200,True,IN
+217,giorgi mamardashvili,giorgi mamardashvili,['Sports'],[17],[1761421200],200,100,True,IN
+218,apple iphone 17 pro max,apple iphone 17 pro max,['Technology'],[18],[1761417000],500,200,True,IN
+219,ra one,ra one,['Entertainment'],[4],[1761471600],200,75,True,IN
+220,hawks vs thunder,hawks vs thunder,['Sports'],[17],[1761443400],200,100,True,IN
+221,lyrics,lyrics,['Entertainment'],[4],[1761436800],500,50,True,IN
+222,perth scorchers vs meteors,perth scorchers vs meteors,['Sports'],[17],[1761441000],200,100,True,IN
+223,roman reigns,roman reigns,['Sports'],[17],[1761471600],200,50,True,IN
+224,manathi ganesan,manathi ganesan,['Entertainment'],[4],[1761423600],500,100,True,IN
+225,jiohotstar bigg boss 19,jiohotstar bigg boss 19,['Entertainment'],[4],[1761421800],200,200,True,IN
+226,ashnoor kaur,ashnoor kaur,['Entertainment'],[4],[1761415800],500,75,True,IN
+227,stranger things season 5,stranger things season 5,['Entertainment'],[4],[1761421200],200,50,True,IN
+228,smackdown live,smackdown live,"['Sports', 'Entertainment']","[17, 4]",[1761461400],200,100,True,IN
+229,गूगल,गगल,['Technology'],[18],[1761442800],200,50,True,IN
+230,lenskart ipo,lenskart ipo,['Business and Finance'],[3],[1761450000],200,50,True,IN
+231,today choghadiya,today choghadiya,['Other'],[11],[1761449400],200,100,True,IN
+232,17 pro max,17 pro max,['Technology'],[18],[1761477000],200,50,True,IN
+233,fluminense vs internacional,fluminense vs internacional,['Sports'],[17],[1761426600],200,50,True,IN
+234,fortaleza vs flamengo,fortaleza vs flamengo,['Sports'],[17],[1761439800],200,75,True,IN
+235,karan aujla,karan aujla,['Entertainment'],[4],[1761416400],200,50,True,IN
+236,epl fixtures,epl fixtures,['Sports'],[17],[1761418200],500,75,True,IN
+237,al nassr match,al nassr match,['Sports'],[17],[1761418200],200,100,True,IN
+238,aiims,aiims,['Jobs and Education'],[9],[1761445800],200,100,True,IN
+239,f1 schedule,f1 schedule,['Sports'],[17],[1761423600],200,100,True,IN
+240,stree,stree,['Entertainment'],[4],[1761419400],200,75,True,IN
+241,sambad,sambad,['Games'],[6],[1761439200],500,50,True,IN
+242,ctet exam,ctet exam,['Jobs and Education'],[9],[1761441600],200,50,True,IN
+243,zohran mamdani,zohran mamdani,['Politics'],[14],[1761422400],200,50,True,IN
+244,hugo ekitike,hugo ekitike,['Sports'],[17],[1761421200],200,100,True,IN
+245,uhsr,uhsr,['Jobs and Education'],[9],[1761463200],200,50,True,IN
+246,ahmedabad,ahmedabad,['Law and Government'],[10],[1761471600],200,50,True,IN
+247,ek deewane ki deewani budget,ek deewane ki deewani budget,['Entertainment'],[4],[1761421800],200,50,True,IN
+248,divya suresh kannada actress,divya suresh kannada actress,['Entertainment'],[4],[1761430200],200,400,True,IN
+249,mirzapur,mirzapur,['Entertainment'],[4],[1761425400],100,50,True,IN
+250,mari selvaraj,mari selvaraj,['Entertainment'],[4],[1761424800],200,75,True,IN
+251,ek deewane ki deewani box office collection,ek deewane ki deewani box office collection,['Entertainment'],[4],[1761422400],200,75,True,IN
+252,redeem code,redeem code,['Games'],[6],[1761448200],100,50,True,IN
+253,bsf,bsf,"['Hobbies and Leisure', 'Pets and Animals']","[8, 13]",[1761437400],200,50,True,IN
+254,bundesliga,bundesliga,['Sports'],[17],[1761423000],500,100,True,IN
+255,76ers vs hornets,76ers vs hornets,['Sports'],[17],[1761446400],100,50,True,IN
+256,thailand,thailand,"['Law and Government', 'Politics']","[10, 14]",[1761421200],200,50,True,IN
+257,belinda bencic,belinda bencic,['Sports'],[17],[1761450600],200,75,True,IN
+258,hii,hii,['Business and Finance'],[3],[1761424800],100,50,True,IN
+259,more,more,['Politics'],[14],[1761431400],100,75,True,IN
+260,fatafat,fatafat,['Games'],[6],[1761456600],200,50,True,IN
+261,sinister,sinister,['Entertainment'],[4],[1761422400],100,50,True,IN
+262,ek deewane ki deewaniyat hit or flop,ek deewane ki deewaniyat hit or flop,['Entertainment'],[4],[1761425400],200,50,True,IN
+263,आज के मौसम की जानकारी,आज क मौसम की जानकारी,['Climate'],[20],[1761444000],100,75,True,IN
+264,pubg,pubg,['Other'],[11],[1761447600],100,50,True,IN
+265,rajya sabha,rajya sabha,"['Politics', 'Law and Government']","[14, 10]",[1761442800],100,75,True,IN
+266,janhvi kapoor,janhvi kapoor,['Entertainment'],[4],[1761427800],100,50,True,IN
+267,26 october,26 october,['Entertainment'],[4],[1761447600],200,50,True,IN
+268,delhi metro,delhi metro,"['Business and Finance', 'Travel and Transportation']","[3, 19]",[1761439800],100,75,True,IN
+269,haveibeenpwned,haveibeenpwned,['Technology'],[18],[1761423000],100,75,True,IN
+270,breaking bad,breaking bad,['Entertainment'],[4],[1761427200],100,50,True,IN
+271,shahid kapoor,shahid kapoor,['Entertainment'],[4],[1761424800],100,75,True,IN
+272,bp,bp,['Business and Finance'],[3],[1761435000],100,75,True,IN
+273,allu arjun,allu arjun,['Entertainment'],[4],[1761423600],100,50,True,IN
+274,shikhar pahariya,shikhar pahariya,['Entertainment'],[4],[1761423000],100,75,True,IN
+275,florian wirtz,florian wirtz,['Sports'],[17],[1761427200],100,100,True,IN
+276,train,train,"['Business and Finance', 'Travel and Transportation']","[3, 19]",[1761436800],100,50,True,IN
+277,bihar election 2025 date,bihar election 2025 date,['Politics'],[14],[1761427200],100,50,True,IN
+278,twitch,twitch,"['Sports', 'Entertainment']","[17, 4]",[1761426600],100,50,True,IN
+279,bruno fernandes,bruno fernandes,['Sports'],[17],[1761417600],100,50,True,IN
+280,on,on,"['Law and Government', 'Politics']","[10, 14]",[1761440400],100,50,True,IN
