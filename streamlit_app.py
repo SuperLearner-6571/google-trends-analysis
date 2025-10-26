@@ -1,6 +1,32 @@
 import altair as alt
 import pandas as pd
 import streamlit as st
+from pytrends.request import TrendReq
+from serpapi import GoogleSearch
+
+params = {
+  "engine": "google",
+  "q": "Fresh Bagels",
+  "location": "Seattle-Tacoma, WA, Washington, United States",
+  "hl": "en",
+  "gl": "us",
+  "google_domain": "google.com",
+  "num": "10",
+  "start": "10",
+  "safe": "active",
+  "api_key": "ea2e946b193fa6215050854e36332aafec1a42a48eff8f95d71b2aab8040fa14"
+}
+
+search = GoogleSearch(params)
+results = search.get_dict()
+organic_results = results["organic_results"]
+
+
+pytrends = TrendReq(hl='en-US', tz=360)
+
+trend_df = pytrends.trending_searches(pn='united_states')
+# print(trend_df.head())
+st.dataframe(trend_df)
 
 # Show the page title and description.
 st.set_page_config(page_title="Google Trend Insights", page_icon="📈")
