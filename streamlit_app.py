@@ -1,9 +1,32 @@
 import altair as alt
 import pandas as pd
 import streamlit as st
-from pytrends.request import TrendReq
-from serpapi import GoogleSearch
+import json
 
+# import pytrends
+from pytrends.request import TrendReq
+import serpapi
+# from serpapi import GoogleSearch
+from trendspy import Trends
+
+tr = Trends()
+trends = tr.trending_now(geo='IN')
+
+# Python Trend Objects
+trend_kw = [trend.keyword for trend in trends]
+normalized_trend_kw = [trend.normalized_keyword for trend in trends]
+trend_topics_names = [trend.topic_names for trend in trends]
+trend_topics_id = [trend.topics for trend in trends]
+trend_started_tmstmp = [trend.started_timestamp for trend in trends]
+trend_volume = [trend.volume for trend in trends]
+trend_volume_growth_pct = [trend.volume_growth_pct for trend in trends]
+trend_is_finished = [trend.is_trend_finished for trend in trends]
+trend_geo = [trend.geo for trend in trends]
+
+final_data = list(zip(trend_kw,normalized_trend_kw,trend_topics_names,trend_topics_id,trend_started_tmstmp,trend_volume,trend_volume_growth_pct,trend_is_finished,trend_geo))
+final_columns = ["Keyword","Normalized Keyword","Topic Name","Topic ID","Started Timestamp","Volume","Volume Growth %","Is Finished","Geography"]
+trending_df = pd.DataFrame(final_data, columns=final_columns)
+trending_df.to_csv("data/trending_df.csv")
 params = {
   "engine": "google",
   "q": "Fresh Bagels",
@@ -17,16 +40,9 @@ params = {
   "api_key": "ea2e946b193fa6215050854e36332aafec1a42a48eff8f95d71b2aab8040fa14"
 }
 
-search = GoogleSearch(params)
-results = search.get_dict()
-organic_results = results["organic_results"]
+# serpapi_client = serpapi.Client(api_key="ea2e946b193fa6215050854e36332aafec1a42a48eff8f95d71b2aab8040fa14")
+# s = serpapi_client.search(engine = 'google_trends_trending_now',geo = 'IN')
 
-
-pytrends = TrendReq(hl='en-US', tz=360)
-
-trend_df = pytrends.trending_searches(pn='united_states')
-# print(trend_df.head())
-st.dataframe(trend_df)
 
 # Show the page title and description.
 st.set_page_config(page_title="Google Trend Insights", page_icon="📈")
@@ -38,7 +54,7 @@ st.write(
     click on the widgets below to explore!
     """
 )
-
+st.dataframe(trending_df)
 
 # Load the data from a CSV. We're caching this so it doesn't reload every time the app
 # reruns (e.g. if the user interacts with the widgets).

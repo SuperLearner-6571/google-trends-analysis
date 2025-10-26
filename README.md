@@ -17,3 +17,8 @@ A simple Streamlit app showing movie data from [The Movie Database (TMDB)](https
    ```
    $ streamlit run streamlit_app.py
    ```
+
+### Important Links
+https://serpapi-python.readthedocs.io/en/latest/
+https://serpapi.com/dashboard
+https://pypi.org/project/trendspy/
