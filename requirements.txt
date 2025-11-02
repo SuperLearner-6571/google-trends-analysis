@@ -3,3 +3,4 @@ pytrends
 serpapi
 trendspy
 json
+pandas

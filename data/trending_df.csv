@@ -1,282 +1,281 @@
-,Keyword,Normalized Keyword,Topic Name,Topic ID,Started Timestamp,Volume,Volume Growth %,Is Finished,Geography
-0,bangladesh women vs india women,bangladesh women vs india women,['Sports'],[17],[1761471600],1000000,1000,False,IN
-1,where to watch real madrid vs fc barcelona,where to watch real madrid vs fc barcelona,['Sports'],[17],[1761484200],500000,1000,False,IN
-2,new zealand women vs england women,new zealand women vs england women,['Sports'],[17],[1761456600],1000000,1000,False,IN
-3,brentford vs liverpool,brentford vs liverpool,['Sports'],[17],[1761415200],100000,1000,False,IN
-4,united states vs nepal,united states vs nepal,['Sports'],[17],[1761456600],100000,1000,False,IN
-5,zakary foulkes,zakary foulkes,['Sports'],[17],[1761439800],200000,1000,False,IN
-6,aston villa vs man city,aston villa vs man city,['Sports'],[17],[1761483600],50000,1000,False,IN
-7,real madrid,real madrid,['Sports'],[17],[1761491400],100000,1000,False,IN
-8,radha yadav,radha yadav,['Sports'],[17],[1761468600],50000,1000,False,IN
-9,arsenal vs crystal palace,arsenal vs crystal palace,['Sports'],[17],[1761483600],50000,1000,False,IN
-10,goa vs jamshedpur,goa vs jamshedpur,['Sports'],[17],[1761484200],50000,1000,False,IN
-11,everton vs tottenham,everton vs tottenham,['Sports'],[17],[1761493200],10000,1000,False,IN
-12,uma chetry,uma chetry,['Sports'],[17],[1761468000],20000,1000,False,IN
-13,बांग्लादेश महिला बनाम भारतीय महिला,बागलादश महिला बनाम भारतीय महिला,['Sports'],[17],[1761471600],20000,1000,False,IN
-14,barcelona,barcelona,['Sports'],[17],[1761492000],20000,1000,False,IN
-15,कल का मौसम,कल का मौसम,['Climate'],[20],[1761492000],500000,50,True,IN
-16,67 emote clash royale emote,67 emote clash royale emote,"['Games', 'Technology']","[6, 18]",[1761471000],10000,1000,False,IN
-17,kane williamson,kane williamson,['Sports'],[17],[1761439200],50000,1000,False,IN
-18,kharna,kharna,['Hobbies and Leisure'],[8],[1761438600],20000,300,False,IN
-19,rm vs barca,rm vs barca,['Sports'],[17],[1761486600],5000,900,False,IN
-20,upcoming mahindra xuv700 rivals,upcoming mahindra xuv700 rivals,"['Autos and Vehicles', 'Shopping']","[1, 16]",[1761473400],5000,500,False,IN
-21,nhpc je admit card,nhpc je admit card,"['Jobs and Education', 'Law and Government']","[9, 10]",[1761462600],10000,500,False,IN
-22,telugu titans,telugu titans,['Sports'],[17],[1761494400],20000,300,False,IN
-23,silver gold rates,silver gold rates,['Business and Finance'],[3],[1761488400],20000,1000,False,IN
-24,yalla shoot live,yalla shoot live,['Sports'],[17],[1761490800],5000,1000,False,IN
-25,charlie javice legal fees,charlie javice legal fees,['Law and Government'],[10],[1761469200],10000,400,False,IN
-26,pedri,pedri,['Sports'],[17],[1761489600],2000,500,False,IN
-27,kabaddi live,kabaddi live,['Sports'],[17],[1761493200],20000,75,False,IN
-28,cyclone in andhra pradesh,cyclone in andhra pradesh,['Climate'],[20],[1761482400],20000,100,False,IN
-29,bournemouth vs nottm forest,bournemouth vs nottm forest,['Sports'],[17],[1761484200],5000,800,False,IN
-30,harmeet singh,harmeet singh,"['Politics', 'Law and Government']","[14, 10]",[1761457800],5000,400,False,IN
-31,school holidays,school holidays,['Hobbies and Leisure'],[8],[1761495600],5000,1000,False,IN
-32,álvaro carreras,alvaro carreras,['Sports'],[17],[1761488400],5000,600,False,IN
-33,kabaddi,kabaddi,['Sports'],[17],[1761495000],20000,50,False,IN
-34,dean huijsen,dean huijsen,['Sports'],[17],[1761489000],2000,300,False,IN
-35,fermín lópez,fermin lopez,"['Sports', 'Entertainment']","[17, 4]",[1761493800],5000,1000,False,IN
-36,ferran torres,ferran torres,['Sports'],[17],[1761489000],2000,200,False,IN
-37,roony bardghji,roony bardghji,['Sports'],[17],[1761498000],1000,800,False,IN
-38,sassuolo vs roma,sassuolo vs roma,['Sports'],[17],[1761484200],2000,200,False,IN
-39,wojciech szczęsny,wojciech szczesny,['Sports'],[17],[1761489000],2000,200,False,IN
-40,salman khan,salman khan,['Entertainment'],[4],[1761475800],5000,100,False,IN
-41,rupali ganguly,rupali ganguly,['Entertainment'],[4],[1761466800],5000,75,False,IN
-42,marufa akter,marufa akter,"['Sports', 'Entertainment']","[17, 4]",[1761474000],5000,500,False,IN
-43,anees bazmee,anees bazmee,['Entertainment'],[4],[1761489600],1000,200,False,IN
-44,danni wyatt-hodge,danni wyatt-hodge,['Sports'],[17],[1761456600],5000,200,False,IN
-45,mumbai weather,mumbai weather,['Climate'],[20],[1761474000],5000,200,False,IN
-46,arda güler,arda guler,['Sports'],[17],[1761490800],1000,200,False,IN
-47,real madrid match,real madrid match,['Sports'],[17],[1761492600],2000,300,False,IN
-48,osasuna vs celta vigo,osasuna vs celta vigo,['Sports'],[17],[1761496800],1000,500,False,IN
-49,thibaut courtois,thibaut courtois,['Sports'],[17],[1761490200],1000,200,False,IN
-50,yuzvendra chahal,yuzvendra chahal,"['Entertainment', 'Sports']","[4, 17]",[1761443400],5000,200,False,IN
-51,bigg boss 19,bigg boss 19,['Entertainment'],[4],[1761499200],5000,50,False,IN
-52,khawaja asif,khawaja asif,['Other'],[11],[1761465000],2000,100,False,IN
-53,vinícius júnior,vinicius junior,['Sports'],[17],[1761490800],1000,100,False,IN
-54,mika singh,mika singh,['Entertainment'],[4],[1761493200],1000,300,False,IN
-55,fotmob,fotmob,['Sports'],[17],[1761490200],1000,200,False,IN
-56,marc casadó,marc casado,['Sports'],[17],[1761497400],500,400,False,IN
-57,fnatic,fnatic,['Games'],[6],[1761489600],1000,100,False,IN
-58,dazn,dazn,['Sports'],[17],[1761488400],2000,400,False,IN
-59,marcus rashford,marcus rashford,['Sports'],[17],[1761491400],2000,200,False,IN
-60,jannik sinner,jannik sinner,['Sports'],[17],[1761484200],10000,1000,True,IN
-61,laliga games,laliga games,['Sports'],[17],[1761490800],1000,100,False,IN
-62,it welcome to derry,it welcome to derry,['Entertainment'],[4],[1761430200],2000,50,False,IN
-63,tata sierra,tata sierra,"['Autos and Vehicles', 'Shopping']","[1, 16]",[1761481200],1000,50,False,IN
-64,brahim díaz,brahim diaz,['Sports'],[17],[1761496800],500,300,False,IN
-65,pau cubarsí,pau cubarsi,['Sports'],[17],[1761489600],1000,100,False,IN
-66,yashoda medicity,yashoda medicity,['Law and Government'],[10],[1761462600],2000,50,False,IN
-67,trent alexander-arnold,trent alexander-arnold,['Sports'],[17],[1761490200],1000,100,False,IN
-68,rodrygo,rodrygo,['Sports'],[17],[1761497400],500,200,False,IN
-69,asean,asean,"['Politics', 'Law and Government']","[14, 10]",[1761474000],2000,75,False,IN
-70,football match today,football match today,['Sports'],[17],[1761490800],1000,100,False,IN
-71,fiorentina vs bologna,fiorentina vs bologna,['Sports'],[17],[1761495000],500,100,False,IN
-72,lewandowski,lewandowski,['Sports'],[17],[1761493200],500,100,False,IN
-73,wolves vs burnley,wolves vs burnley,['Sports'],[17],[1761484200],5000,500,True,IN
-74,raphinha,raphinha,['Sports'],[17],[1761494400],500,100,False,IN
-75,revenge,revenge,['Sports'],[17],[1761468600],1000,50,False,IN
-76,न्यूजीलैंड महिला बनाम इंग्लैंड महिला,नयजीलड महिला बनाम इगलड महिला,['Sports'],[17],[1761456600],10000,700,True,IN
-77,dani ceballos,dani ceballos,['Sports'],[17],[1761498600],500,100,False,IN
-78,sir,sir,"['Politics', 'Law and Government']","[14, 10]",[1761444600],2000,100,False,IN
-79,eric garcía,eric garcia,['Sports'],[17],[1761489000],1000,100,False,IN
-80,idli kadai,idli kadai,['Entertainment'],[4],[1761483600],1000,75,False,IN
-81,bigg boss malayalam season 7,bigg boss malayalam season 7,['Entertainment'],[4],[1761496200],500,75,False,IN
-82,manchester united premier league,manchester united premier league,['Sports'],[17],[1761489600],5000,100,False,IN
-83,dani carvajal,dani carvajal,['Sports'],[17],[1761498600],200,100,False,IN
-84,sonakshi sinha,sonakshi sinha,"['Entertainment', 'Health']","[4, 7]",[1761495600],1000,300,True,IN
-85,nicki nicole,nicki nicole,['Entertainment'],[4],[1761498000],200,100,False,IN
-86,mumbai vs chhattisgarh,mumbai vs chhattisgarh,['Sports'],[17],[1761453000],10000,700,True,IN
-87,sobhana mostary,sobhana mostary,['Sports'],[17],[1761480600],5000,900,True,IN
-88,mallorca vs levante,mallorca vs levante,['Sports'],[17],[1761480600],2000,300,True,IN
-89,luke wood,luke wood,['Sports'],[17],[1761439200],10000,1000,True,IN
-90,mp police admit card,mp police admit card,"['Jobs and Education', 'Law and Government']","[9, 10]",[1761443400],5000,200,True,IN
-91,laughter chefs season 3,laughter chefs season 3,['Entertainment'],[4],[1761491400],500,50,False,IN
-92,epic,epic,['Entertainment'],[4],[1761489600],1000,200,True,IN
-93,vladimir putin,vladimir putin,['Law and Government'],[10],[1761496200],500,50,False,IN
-94,streameast,streameast,['Sports'],[17],[1761491400],1000,200,True,IN
-95,इंगलैंड बनाम न्यूजीलैंड,इगलड बनाम नयजीलड,['Sports'],[17],[1761439200],20000,1000,True,IN
-96,ronald araújo,ronald araujo,['Sports'],[17],[1761497400],200,75,False,IN
-97,sudheer babu,sudheer babu,['Entertainment'],[4],[1761495600],1000,100,True,IN
-98,dude tamil movie,dude tamil movie,['Entertainment'],[4],[1761473400],2000,200,True,IN
-99,hansi flick,hansi flick,['Sports'],[17],[1761498000],200,50,False,IN
-100,mexican gp,mexican gp,['Sports'],[17],[1761498000],2000,50,False,IN
-101,bengal vs gujarat,bengal vs gujarat,['Sports'],[17],[1761453600],5000,500,True,IN
-102,navjot singh sidhu,navjot singh sidhu,['Sports'],[17],[1761495600],500,300,True,IN
-103,jamnagar,jamnagar,['Entertainment'],[4],[1761480000],2000,100,True,IN
-104,sm26,sm26,['Games'],[6],[1761472800],2000,200,True,IN
-105,alexander zverev,alexander zverev,['Sports'],[17],[1761484800],2000,200,True,IN
-106,sidharth malhotra,sidharth malhotra,['Entertainment'],[4],[1761499800],200,75,False,IN
-107,randal kolo muani,randal kolo muani,['Sports'],[17],[1761499800],200,50,False,IN
-108,jules koundé,jules kounde,['Sports'],[17],[1761490800],500,50,False,IN
-109,endrick,endrick,['Sports'],[17],[1761498600],200,50,False,IN
-110,fabrizio romano,fabrizio romano,['Sports'],[17],[1761467400],2000,300,True,IN
-111,मेहंदी का डिजाइन,महदी का डिजाइन,['Other'],[11],[1761490200],1000,100,True,IN
-112,હવામાન,હવામાન,['Other'],[11],[1761441000],20000,100,True,IN
-113,gavi,gavi,['Sports'],[17],[1761499800],200,50,False,IN
-114,daily horoscope today,daily horoscope today,['Other'],[11],[1761460200],5000,500,True,IN
-115,benfica vs arouca,benfica vs arouca,['Sports'],[17],[1761418200],5000,500,True,IN
-116,esports,esports,['Games'],[6],[1761491400],500,100,True,IN
-117,ramya moksha,ramya moksha,['Entertainment'],[4],[1761496800],200,100,True,IN
-118,galatasaray vs göztepe,galatasaray vs goztepe,['Sports'],[17],[1761484800],1000,100,True,IN
-119,shubham ranjane,shubham ranjane,['Sports'],[17],[1761459000],2000,100,True,IN
-120,aibe,aibe,"['Jobs and Education', 'Law and Government']","[9, 10]",[1761481200],2000,50,True,IN
-121,saudi pro league,saudi pro league,['Sports'],[17],[1761419400],20000,1000,True,IN
-122,shreyas iyer injury,shreyas iyer injury,['Sports'],[17],[1761486600],1000,50,True,IN
-123,valencia vs villarreal,valencia vs villarreal,['Sports'],[17],[1761416400],5000,500,True,IN
-124,साप्ताहिक राशिफल 26 अक्टूबर,सापताहिक राशिफल 26 अकटबर,['Entertainment'],[4],[1761436800],2000,100,True,IN
-125,gen v,gen v,['Entertainment'],[4],[1761466200],2000,100,True,IN
-126,nothing os 4.0,nothing os 4.0,['Technology'],[18],[1761479400],1000,200,True,IN
-127,वीडियो,वीडियो,['Entertainment'],[4],[1761470400],2000,100,True,IN
-128,jadon sancho,jadon sancho,['Sports'],[17],[1761489000],500,100,True,IN
-129,saudi arabia,saudi arabia,['Law and Government'],[10],[1761450600],2000,200,True,IN
-130,losc vs metz,losc vs metz,['Sports'],[17],[1761486000],1000,75,True,IN
-131,premier league standings,premier league standings,['Sports'],[17],[1761417000],5000,100,True,IN
-132,shehnaaz gill,shehnaaz gill,['Entertainment'],[4],[1761494400],500,50,True,IN
-133,queen sirikit thailand,queen sirikit thailand,['Law and Government'],[10],[1761493800],500,100,True,IN
-134,guru nanak jayanti 2025,guru nanak jayanti 2025,['Other'],[11],[1761482400],1000,50,True,IN
-135,bengaluru,bengaluru,['Politics'],[14],[1761421800],2000,200,True,IN
-136,2026 hyundai venue facelift,2026 hyundai venue facelift,['Autos and Vehicles'],[1],[1761417000],5000,200,True,IN
-137,torino vs genoa,torino vs genoa,['Sports'],[17],[1761475800],1000,100,True,IN
-138,pluto tv,pluto tv,['Entertainment'],[4],[1761492000],500,75,True,IN
-139,bigg boss 9 telugu elimination today,bigg boss 9 telugu elimination today,['Entertainment'],[4],[1761495600],200,75,True,IN
-140,jos buttler,jos buttler,"['Entertainment', 'Sports']","[4, 17]",[1761440400],2000,800,True,IN
-141,kill,kill,['Law and Government'],[10],[1761491400],500,75,True,IN
-142,bein sports,bein sports,['Sports'],[17],[1761492000],500,75,True,IN
-143,lens vs marseille,lens vs marseille,['Sports'],[17],[1761416400],2000,400,True,IN
-144,mehdi,mehdi,['Politics'],[14],[1761492000],500,50,True,IN
-145,capricorn horoscope today,capricorn horoscope today,['Other'],[11],[1761473400],1000,400,True,IN
-146,ramya krishnan,ramya krishnan,['Entertainment'],[4],[1761492600],500,100,True,IN
-147,ottplay,ottplay,['Entertainment'],[4],[1761491400],500,200,True,IN
-148,emiliano martínez,emiliano martinez,['Sports'],[17],[1761487200],500,75,True,IN
-149,ciryl gane,ciryl gane,['Sports'],[17],[1761417600],5000,200,True,IN
-150,chhath geet,chhath geet,['Entertainment'],[4],[1761432000],2000,100,True,IN
-151,epl,epl,['Sports'],[17],[1761418800],10000,100,True,IN
-152,eduardo camavinga,eduardo camavinga,['Sports'],[17],[1761490800],500,50,True,IN
-153,आज का मौसम,आज का मौसम,['Climate'],[20],[1761440400],5000,100,True,IN
-154,gold crash today,gold crash today,['Business and Finance'],[3],[1761419400],5000,1000,True,IN
-155,weather forecast,weather forecast,['Climate'],[20],[1761480000],1000,100,True,IN
-156,today gold prices,today gold prices,['Business and Finance'],[3],[1761432000],2000,500,True,IN
-157,sam curran,sam curran,['Sports'],[17],[1761441000],2000,700,True,IN
-158,pakistan cricket news,pakistan cricket news,['Sports'],[17],[1761449400],2000,100,True,IN
-159,मौसम की जानकारी,मौसम की जानकारी,['Climate'],[20],[1761439200],2000,100,True,IN
-160,eredivisie,eredivisie,['Sports'],[17],[1761478800],500,75,True,IN
-161,pune,pune,['Other'],[11],[1761428400],2000,50,True,IN
-162,satellite images,satellite images,"['Politics', 'Law and Government']","[14, 10]",[1761437400],1000,75,True,IN
-163,weekly horoscope virgo,weekly horoscope virgo,['Other'],[11],[1761490200],500,50,True,IN
-164,moon,moon,"['Science', 'Health']","[15, 7]",[1761486000],500,75,True,IN
-165,cremonese vs atalanta,cremonese vs atalanta,['Sports'],[17],[1761416400],1000,100,True,IN
-166,umar nurmagomedov,umar nurmagomedov,['Sports'],[17],[1761417000],1000,300,True,IN
-167,aries horoscope today,aries horoscope today,['Other'],[11],[1761456000],2000,300,True,IN
-168,fubotv,fubotv,['Business and Finance'],[3],[1761493200],200,75,True,IN
-169,hrithik roshan,hrithik roshan,['Entertainment'],[4],[1761460800],1000,100,True,IN
-170,goa weather,goa weather,['Other'],[11],[1761476400],500,50,True,IN
-171,interstellar object 3i atlas,interstellar object 3i atlas,['Science'],[15],[1761426000],2000,900,True,IN
-172,prime volleyball,prime volleyball,['Sports'],[17],[1761489600],200,75,True,IN
-173,australia cricket team,australia cricket team,['Sports'],[17],[1761465600],1000,100,True,IN
-174,labh pancham muhurat,labh pancham muhurat,['Hobbies and Leisure'],[8],[1761445800],1000,100,True,IN
-175,surat,surat,['Business and Finance'],[3],[1761480600],500,50,True,IN
-176,feyenoord vs psv,feyenoord vs psv,['Sports'],[17],[1761483600],500,50,True,IN
-177,nuggets vs suns,nuggets vs suns,['Sports'],[17],[1761445200],1000,100,True,IN
-178,eric schmidt,eric schmidt,['Business and Finance'],[3],[1761447600],1000,100,True,IN
-179,whether,whether,['Politics'],[14],[1761443400],1000,75,True,IN
-180,raúl asencio,raul asencio,['Sports'],[17],[1761490800],200,100,True,IN
-181,mann ki baat,mann ki baat,['Politics'],[14],[1761456000],1000,100,True,IN
-182,pl,pl,['Politics'],[14],[1761424200],2000,200,True,IN
-183,alexander volkov,alexander volkov,['Sports'],[17],[1761416400],2000,300,True,IN
-184,roi roi binale movie ticket booking,roi roi binale movie ticket booking,['Entertainment'],[4],[1761487800],200,50,True,IN
-185,kaoru mitoma,kaoru mitoma,['Sports'],[17],[1761450600],500,100,True,IN
-186,cruz azul vs monterrey,cruz azul vs monterrey,['Sports'],[17],[1761448200],1000,100,True,IN
-187,वेदर,वदर,['Climate'],[20],[1761439200],1000,200,True,IN
-188,mario bautista,mario bautista,['Sports'],[17],[1761416400],1000,200,True,IN
-189,boom,boom,['Other'],[11],[1761489600],200,50,True,IN
-190,latvia,latvia,"['Business and Finance', 'Law and Government']","[3, 10]",[1761452400],500,50,True,IN
-191,bihar si,bihar si,"['Jobs and Education', 'Law and Government']","[9, 10]",[1761486600],200,50,True,IN
-192,box office collection kantara chapter 1,box office collection kantara chapter 1,['Entertainment'],[4],[1761461400],1000,500,True,IN
-193,lokah chapter 1 movie,lokah chapter 1 movie,['Entertainment'],[4],[1761469800],500,200,True,IN
-194,samay raina,samay raina,['Entertainment'],[4],[1761463800],500,50,True,IN
-195,virna jandiroba,virna jandiroba,['Sports'],[17],[1761419400],1000,400,True,IN
-196,हैरी ब्रूक,हरी बरक,['Sports'],[17],[1761448200],500,100,True,IN
-197,mlb,mlb,['Sports'],[17],[1761441000],500,100,True,IN
-198,antwerp vs club brugge,antwerp vs club brugge,['Sports'],[17],[1761483000],200,75,True,IN
-199,auqib nabi,auqib nabi,['Sports'],[17],[1761480000],500,50,True,IN
-200,fc bayern munich,fc bayern munich,['Sports'],[17],[1761452400],500,100,True,IN
-201,caoimhin kelleher,caoimhin kelleher,['Sports'],[17],[1761420000],500,300,True,IN
-202,jordan henderson,jordan henderson,['Sports'],[17],[1761419400],500,200,True,IN
-203,bhojpuri chhath puja,bhojpuri chhath puja,['Entertainment'],[4],[1761446400],500,50,True,IN
-204,crypto exchange binance,crypto exchange binance,['Business and Finance'],[3],[1761445800],500,600,True,IN
-205,pm kisan 21st installment date,pm kisan 21st installment date,['Law and Government'],[10],[1761435600],200,75,True,IN
-206,mizoram,mizoram,['Other'],[11],[1761450600],500,50,True,IN
-207,mexico city grand prix,mexico city grand prix,['Sports'],[17],[1761452400],500,75,True,IN
-208,mpsc,mpsc,['Law and Government'],[10],[1761454200],500,100,True,IN
-209,mizkif,mizkif,['Entertainment'],[4],[1761447600],500,50,True,IN
-210,colleen hoover regretting you,colleen hoover regretting you,['Entertainment'],[4],[1761460800],200,100,True,IN
-211,blue jays vs dodgers,blue jays vs dodgers,['Sports'],[17],[1761438600],200,75,True,IN
-212,rush,rush,['Sports'],[17],[1761450600],200,50,True,IN
-213,dango ouattara,dango ouattara,['Sports'],[17],[1761420000],500,300,True,IN
-214,क्या आज बारिश होगी?,कया आज बारिश होगी?,['Climate'],[20],[1761438600],200,100,True,IN
-215,bigg boss 19,bigg boss 19,['Entertainment'],[4],[1761416400],1000,50,True,IN
-216,aleksandar rakić,aleksandar rakic,['Sports'],[17],[1761415800],500,200,True,IN
-217,giorgi mamardashvili,giorgi mamardashvili,['Sports'],[17],[1761421200],200,100,True,IN
-218,apple iphone 17 pro max,apple iphone 17 pro max,['Technology'],[18],[1761417000],500,200,True,IN
-219,ra one,ra one,['Entertainment'],[4],[1761471600],200,75,True,IN
-220,hawks vs thunder,hawks vs thunder,['Sports'],[17],[1761443400],200,100,True,IN
-221,lyrics,lyrics,['Entertainment'],[4],[1761436800],500,50,True,IN
-222,perth scorchers vs meteors,perth scorchers vs meteors,['Sports'],[17],[1761441000],200,100,True,IN
-223,roman reigns,roman reigns,['Sports'],[17],[1761471600],200,50,True,IN
-224,manathi ganesan,manathi ganesan,['Entertainment'],[4],[1761423600],500,100,True,IN
-225,jiohotstar bigg boss 19,jiohotstar bigg boss 19,['Entertainment'],[4],[1761421800],200,200,True,IN
-226,ashnoor kaur,ashnoor kaur,['Entertainment'],[4],[1761415800],500,75,True,IN
-227,stranger things season 5,stranger things season 5,['Entertainment'],[4],[1761421200],200,50,True,IN
-228,smackdown live,smackdown live,"['Sports', 'Entertainment']","[17, 4]",[1761461400],200,100,True,IN
-229,गूगल,गगल,['Technology'],[18],[1761442800],200,50,True,IN
-230,lenskart ipo,lenskart ipo,['Business and Finance'],[3],[1761450000],200,50,True,IN
-231,today choghadiya,today choghadiya,['Other'],[11],[1761449400],200,100,True,IN
-232,17 pro max,17 pro max,['Technology'],[18],[1761477000],200,50,True,IN
-233,fluminense vs internacional,fluminense vs internacional,['Sports'],[17],[1761426600],200,50,True,IN
-234,fortaleza vs flamengo,fortaleza vs flamengo,['Sports'],[17],[1761439800],200,75,True,IN
-235,karan aujla,karan aujla,['Entertainment'],[4],[1761416400],200,50,True,IN
-236,epl fixtures,epl fixtures,['Sports'],[17],[1761418200],500,75,True,IN
-237,al nassr match,al nassr match,['Sports'],[17],[1761418200],200,100,True,IN
-238,aiims,aiims,['Jobs and Education'],[9],[1761445800],200,100,True,IN
-239,f1 schedule,f1 schedule,['Sports'],[17],[1761423600],200,100,True,IN
-240,stree,stree,['Entertainment'],[4],[1761419400],200,75,True,IN
-241,sambad,sambad,['Games'],[6],[1761439200],500,50,True,IN
-242,ctet exam,ctet exam,['Jobs and Education'],[9],[1761441600],200,50,True,IN
-243,zohran mamdani,zohran mamdani,['Politics'],[14],[1761422400],200,50,True,IN
-244,hugo ekitike,hugo ekitike,['Sports'],[17],[1761421200],200,100,True,IN
-245,uhsr,uhsr,['Jobs and Education'],[9],[1761463200],200,50,True,IN
-246,ahmedabad,ahmedabad,['Law and Government'],[10],[1761471600],200,50,True,IN
-247,ek deewane ki deewani budget,ek deewane ki deewani budget,['Entertainment'],[4],[1761421800],200,50,True,IN
-248,divya suresh kannada actress,divya suresh kannada actress,['Entertainment'],[4],[1761430200],200,400,True,IN
-249,mirzapur,mirzapur,['Entertainment'],[4],[1761425400],100,50,True,IN
-250,mari selvaraj,mari selvaraj,['Entertainment'],[4],[1761424800],200,75,True,IN
-251,ek deewane ki deewani box office collection,ek deewane ki deewani box office collection,['Entertainment'],[4],[1761422400],200,75,True,IN
-252,redeem code,redeem code,['Games'],[6],[1761448200],100,50,True,IN
-253,bsf,bsf,"['Hobbies and Leisure', 'Pets and Animals']","[8, 13]",[1761437400],200,50,True,IN
-254,bundesliga,bundesliga,['Sports'],[17],[1761423000],500,100,True,IN
-255,76ers vs hornets,76ers vs hornets,['Sports'],[17],[1761446400],100,50,True,IN
-256,thailand,thailand,"['Law and Government', 'Politics']","[10, 14]",[1761421200],200,50,True,IN
-257,belinda bencic,belinda bencic,['Sports'],[17],[1761450600],200,75,True,IN
-258,hii,hii,['Business and Finance'],[3],[1761424800],100,50,True,IN
-259,more,more,['Politics'],[14],[1761431400],100,75,True,IN
-260,fatafat,fatafat,['Games'],[6],[1761456600],200,50,True,IN
-261,sinister,sinister,['Entertainment'],[4],[1761422400],100,50,True,IN
-262,ek deewane ki deewaniyat hit or flop,ek deewane ki deewaniyat hit or flop,['Entertainment'],[4],[1761425400],200,50,True,IN
-263,आज के मौसम की जानकारी,आज क मौसम की जानकारी,['Climate'],[20],[1761444000],100,75,True,IN
-264,pubg,pubg,['Other'],[11],[1761447600],100,50,True,IN
-265,rajya sabha,rajya sabha,"['Politics', 'Law and Government']","[14, 10]",[1761442800],100,75,True,IN
-266,janhvi kapoor,janhvi kapoor,['Entertainment'],[4],[1761427800],100,50,True,IN
-267,26 october,26 october,['Entertainment'],[4],[1761447600],200,50,True,IN
-268,delhi metro,delhi metro,"['Business and Finance', 'Travel and Transportation']","[3, 19]",[1761439800],100,75,True,IN
-269,haveibeenpwned,haveibeenpwned,['Technology'],[18],[1761423000],100,75,True,IN
-270,breaking bad,breaking bad,['Entertainment'],[4],[1761427200],100,50,True,IN
-271,shahid kapoor,shahid kapoor,['Entertainment'],[4],[1761424800],100,75,True,IN
-272,bp,bp,['Business and Finance'],[3],[1761435000],100,75,True,IN
-273,allu arjun,allu arjun,['Entertainment'],[4],[1761423600],100,50,True,IN
-274,shikhar pahariya,shikhar pahariya,['Entertainment'],[4],[1761423000],100,75,True,IN
-275,florian wirtz,florian wirtz,['Sports'],[17],[1761427200],100,100,True,IN
-276,train,train,"['Business and Finance', 'Travel and Transportation']","[3, 19]",[1761436800],100,50,True,IN
-277,bihar election 2025 date,bihar election 2025 date,['Politics'],[14],[1761427200],100,50,True,IN
-278,twitch,twitch,"['Sports', 'Entertainment']","[17, 4]",[1761426600],100,50,True,IN
-279,bruno fernandes,bruno fernandes,['Sports'],[17],[1761417600],100,50,True,IN
-280,on,on,"['Law and Government', 'Politics']","[10, 14]",[1761440400],100,50,True,IN
+,Keyword,Normalized Keyword,Topic Name,Topic ID,Started Timestamp,Ended Timestamp,Volume,Volume Growth %,Is Finished,Geography,Start Time,End Time
+0,india women vs south africa women,india women vs south africa women,['Sports'],[17],[1762044000],,5000000,1000,False,IN,2025-11-02 00:40:00,2025-11-02 00:40:00
+1,aus vs ind,aus vs ind,['Other'],[11],[1762069200],,500000,1000,False,IN,2025-11-02 07:40:00,2025-11-02 07:40:00
+2,real madrid vs valencia,real madrid vs valencia,['Sports'],[17],[1762023600],,200000,1000,False,IN,2025-11-01 19:00:00,2025-11-01 19:00:00
+3,jitesh sharma,jitesh sharma,['Sports'],[17],[1762069200],,100000,1000,False,IN,2025-11-02 07:40:00,2025-11-02 07:40:00
+4,cricbuzz,cricbuzz,['Sports'],[17],[1762078800],,500000,300,False,IN,2025-11-02 10:20:00,2025-11-02 10:20:00
+5,al-nassr vs al feiha,al-nassr vs al feiha,['Sports'],[17],[1762015200],,100000,1000,False,IN,2025-11-01 16:40:00,2025-11-01 16:40:00
+6,nottm forest vs man united,nottm forest vs man united,['Sports'],[17],[1762005600],,100000,1000,False,IN,2025-11-01 14:00:00,2025-11-01 14:00:00
+7,sean abbott,sean abbott,['Sports'],[17],[1762068600],,50000,1000,False,IN,2025-11-02 07:30:00,2025-11-02 07:30:00
+8,liverpool vs aston villa,liverpool vs aston villa,['Sports'],[17],[1762024200],,50000,1000,False,IN,2025-11-01 19:10:00,2025-11-01 19:10:00
+9,tottenham vs chelsea,tottenham vs chelsea,['Sports'],[17],[1762014600],,50000,1000,False,IN,2025-11-01 16:30:00,2025-11-01 16:30:00
+10,burnley vs arsenal,burnley vs arsenal,['Sports'],[17],[1762006200],,50000,1000,False,IN,2025-11-01 14:10:00,2025-11-01 14:10:00
+11,tim david,tim david,['Sports'],[17],[1762070400],,50000,1000,False,IN,2025-11-02 08:00:00,2025-11-02 08:00:00
+12,भारतीय महिला बनाम दक्षिण अफ़्रीका महिलाएं,भारतीय महिला बनाम दकषिण अफरीका महिलाए,['Sports'],[17],[1762074000],,20000,1000,False,IN,2025-11-02 09:00:00,2025-11-02 09:00:00
+13,ऑस्ट्रेलिया बनाम भारत,ऑसटरलिया बनाम भारत,['Sports'],[17],[1762072200],,100000,1000,False,IN,2025-11-02 08:30:00,2025-11-02 08:30:00
+14,usman tariq,usman tariq,"['Sports', 'Entertainment']","[17, 4]",[1762007400],,50000,1000,False,IN,2025-11-01 14:30:00,2025-11-01 14:30:00
+15,abhishek sharma,abhishek sharma,"['Sports', 'Entertainment']","[17, 4]",[1762077000],,50000,1000,False,IN,2025-11-02 09:50:00,2025-11-02 09:50:00
+16,srk birthday,srk birthday,['Entertainment'],[4],[1762007400],,20000,700,False,IN,2025-11-01 14:30:00,2025-11-01 14:30:00
+17,afghanistan national cricket team vs zimbabwe national cricket team match scorecard,afghanistan national cricket team vs zimbabwe national cricket team match scorecard,['Sports'],[17],[1762081800],,20000,1000,False,IN,2025-11-02 11:10:00,2025-11-02 11:10:00
+18,bayern vs leverkusen,bayern vs leverkusen,['Sports'],[17],[1762015200],,20000,1000,False,IN,2025-11-01 16:40:00,2025-11-01 16:40:00
+19,king movie,king movie,['Entertainment'],[4],[1762063800],,20000,700,False,IN,2025-11-02 06:10:00,2025-11-02 06:10:00
+20,nathan ellis,nathan ellis,['Sports'],[17],[1762080000],,20000,1000,False,IN,2025-11-02 10:40:00,2025-11-02 10:40:00
+21,goa vs northeast united,goa vs northeast united,['Sports'],[17],[1762002600],,20000,1000,False,IN,2025-11-01 13:10:00,2025-11-01 13:10:00
+22,shivam dube,shivam dube,['Sports'],[17],[1762071600],,20000,1000,False,IN,2025-11-02 08:20:00,2025-11-02 08:20:00
+23,ceowestbengal,ceowestbengal,['Politics'],[14],[1762022400],,20000,600,False,IN,2025-11-01 18:40:00,2025-11-01 18:40:00
+24,tech professional us visa refused,tech professional us visa refused,['Law and Government'],[10],[1762054800],,10000,900,False,IN,2025-11-02 03:40:00,2025-11-02 03:40:00
+25,jio hotstar,jio hotstar,['Entertainment'],[4],[1762072200],,100000,300,False,IN,2025-11-02 08:30:00,2025-11-02 08:30:00
+26,shubman gill,shubman gill,['Sports'],[17],[1762080000],,20000,1000,False,IN,2025-11-02 10:40:00,2025-11-02 10:40:00
+27,mahindra xev 9s electric suv,mahindra xev 9s electric suv,"['Autos and Vehicles', 'Shopping']","[1, 16]",[1762017000],,20000,800,False,IN,2025-11-01 17:10:00,2025-11-01 17:10:00
+28,australian men’s cricket team vs india national cricket team match scorecard,australian men’s cricket team vs india national cricket team match scorecard,['Sports'],[17],[1762069800],[1762075200],500000,1000,True,IN,2025-11-02 07:50:00,2025-11-02 07:50:00
+29,isro cms 03 satellite launch,isro cms 03 satellite launch,"['Business and Finance', 'Science']","[3, 15]",[1762063800],,10000,600,False,IN,2025-11-02 06:10:00,2025-11-02 06:10:00
+30,verona vs inter,verona vs inter,['Sports'],[17],[1762080600],,5000,1000,False,IN,2025-11-02 10:50:00,2025-11-02 10:50:00
+31,jasprit bumrah,jasprit bumrah,['Sports'],[17],[1762071600],,20000,1000,False,IN,2025-11-02 08:20:00,2025-11-02 08:20:00
+32,atlético madrid vs sevilla,atletico madrid vs sevilla,['Sports'],[17],[1762006800],,20000,1000,False,IN,2025-11-01 14:20:00,2025-11-01 14:20:00
+33,operation safed sagar netflix,operation safed sagar netflix,['Entertainment'],[4],[1762068600],,5000,600,False,IN,2025-11-02 07:30:00,2025-11-02 07:30:00
+34,axar patel,axar patel,['Sports'],[17],[1762082400],,10000,1000,False,IN,2025-11-02 11:20:00,2025-11-02 11:20:00
+35,ind w,ind w,['Sports'],[17],[1762076400],,10000,200,False,IN,2025-11-02 09:40:00,2025-11-02 09:40:00
+36,tanzanian president samia suluhu hassan,tanzanian president samia suluhu hassan,['Politics'],[14],[1762008000],,5000,200,False,IN,2025-11-01 14:40:00,2025-11-01 14:40:00
+37,divya deshmukh chess world cup,divya deshmukh chess world cup,"['Games', 'Sports']","[6, 17]",[1762043400],,5000,200,False,IN,2025-11-02 00:30:00,2025-11-02 00:30:00
+38,jemimah rodrigues cricketer,jemimah rodrigues cricketer,['Sports'],[17],[1762065000],,5000,200,False,IN,2025-11-02 06:30:00,2025-11-02 06:30:00
+39,arun matheswaran,arun matheswaran,['Entertainment'],[4],[1762000800],,10000,300,False,IN,2025-11-01 12:40:00,2025-11-01 12:40:00
+40,ऑस्ट्रेलिया वि भारत,ऑसटरलिया वि भारत,['Sports'],[17],[1762072200],,5000,1000,False,IN,2025-11-02 08:30:00,2025-11-02 08:30:00
+41,nadine de klerk,nadine de klerk,['Sports'],[17],[1762083000],,2000,700,False,IN,2025-11-02 11:30:00,2025-11-02 11:30:00
+42,tata motors car sales,tata motors car sales,"['Autos and Vehicles', 'Business and Finance']","[1, 3]",[1762044000],,5000,400,False,IN,2025-11-02 00:40:00,2025-11-02 00:40:00
+43,वाशिंगटन सुंदर,वाशिगटन सदर,['Sports'],[17],[1762081800],,1000,800,False,IN,2025-11-02 11:10:00,2025-11-02 11:10:00
+44,arshdeep singh,arshdeep singh,['Sports'],[17],[1762071600],[1762081200],20000,1000,True,IN,2025-11-02 08:20:00,2025-11-02 08:20:00
+45,cricbuzz women,cricbuzz women,['Sports'],[17],[1762075800],,5000,200,False,IN,2025-11-02 09:30:00,2025-11-02 09:30:00
+46,jiohotstar,jiohotstar,['Technology'],[18],[1762071600],[1762077000],50000,300,True,IN,2025-11-02 08:20:00,2025-11-02 08:20:00
+47,josh inglis,josh inglis,['Sports'],[17],[1762071000],[1762081800],20000,1000,True,IN,2025-11-02 08:10:00,2025-11-02 08:10:00
+48,bet365,bet365,"['Sports', 'Games']","[17, 6]",[1762072800],,2000,100,False,IN,2025-11-02 08:40:00,2025-11-02 08:40:00
+49,australia vs england ashes series,australia vs england ashes series,['Sports'],[17],[1762075200],,1000,100,False,IN,2025-11-02 09:20:00,2025-11-02 09:20:00
+50,ajit agarkar,ajit agarkar,['Sports'],[17],[1762082400],,500,300,False,IN,2025-11-02 11:20:00,2025-11-02 11:20:00
+51,wwe saturday night main event,wwe saturday night main event,"['Sports', 'Entertainment']","[17, 4]",[1762017600],[1762082400],20000,900,True,IN,2025-11-01 17:20:00,2025-11-01 17:20:00
+52,jiostar,jiostar,['Politics'],[14],[1762072200],,2000,100,False,IN,2025-11-02 08:30:00,2025-11-02 08:30:00
+53,अफ़ग़ानिस्तान बनाम ज़िम्बाब्वे,अफगानिसतान बनाम जिमबाबव,['Sports'],[17],[1762083600],,1000,600,False,IN,2025-11-02 11:40:00,2025-11-02 11:40:00
+54,al-khaleej vs al-ittihad,al-khaleej vs al-ittihad,['Sports'],[17],[1762005000],[1762081800],20000,1000,True,IN,2025-11-01 13:50:00,2025-11-01 13:50:00
+55,bmic,bmic,['Games'],[6],[1762074600],,1000,100,False,IN,2025-11-02 09:10:00,2025-11-02 09:10:00
+56,matt short,matt short,['Sports'],[17],[1762075800],[1762078800],20000,1000,True,IN,2025-11-02 09:30:00,2025-11-02 09:30:00
+57,t20 world cup 2026,t20 world cup 2026,['Sports'],[17],[1762074000],,1000,100,False,IN,2025-11-02 09:00:00,2025-11-02 09:00:00
+58,nashville vs inter miami,nashville vs inter miami,['Sports'],[17],[1762041600],[1762063200],50000,1000,True,IN,2025-11-02 00:00:00,2025-11-02 00:00:00
+59,psg vs nice,psg vs nice,['Sports'],[17],[1762009800],[1762079400],20000,1000,True,IN,2025-11-01 15:10:00,2025-11-01 15:10:00
+60,cb,cb,['Sports'],[17],[1762083600],,1000,400,False,IN,2025-11-02 11:40:00,2025-11-02 11:40:00
+61,नेथन एलिस,नथन एलिस,['Sports'],[17],[1762079400],,500,100,False,IN,2025-11-02 10:30:00,2025-11-02 10:30:00
+62,voter rolls,voter rolls,['Politics'],[14],[1762064400],,2000,100,False,IN,2025-11-02 06:20:00,2025-11-02 06:20:00
+63,অস্ট্রেলিয়া বনাম ভারত,অসটরেলিযা বনাম ভারত,['Sports'],[17],[1762072200],,1000,100,False,IN,2025-11-02 08:30:00,2025-11-02 08:30:00
+64,ipl 2025,ipl 2025,['Sports'],[17],[1762076400],,1000,75,False,IN,2025-11-02 09:40:00,2025-11-02 09:40:00
+65,sm27 lottery result today,sm27 lottery result today,['Games'],[6],[1762079400],,1000,100,False,IN,2025-11-02 10:30:00,2025-11-02 10:30:00
+66,itat delhi cash deposit case,itat delhi cash deposit case,"['Business and Finance', 'Law and Government']","[3, 10]",[1762071000],[1762083000],5000,700,True,IN,2025-11-02 08:10:00,2025-11-02 08:10:00
+67,jhulan goswami,jhulan goswami,['Sports'],[17],[1762075200],,1000,200,False,IN,2025-11-02 09:20:00,2025-11-02 09:20:00
+68,ind va sa,ind va sa,['Sports'],[17],[1762075800],,500,75,False,IN,2025-11-02 09:30:00,2025-11-02 09:30:00
+69,cric,cric,['Sports'],[17],[1762078800],,500,100,False,IN,2025-11-02 10:20:00,2025-11-02 10:20:00
+70,cremonese vs juventus,cremonese vs juventus,['Sports'],[17],[1762024200],[1762075800],10000,1000,True,IN,2025-11-01 19:10:00,2025-11-01 19:10:00
+71,ஆஸ்திரேலியா - இந்தியா,ஆஸதிரேலியா - இநதியா,['Sports'],[17],[1762072200],,1000,75,False,IN,2025-11-02 08:30:00,2025-11-02 08:30:00
+72,heavy rainfall alert,heavy rainfall alert,['Other'],[11],[1762019400],[1762058400],20000,1000,True,IN,2025-11-01 17:50:00,2025-11-01 17:50:00
+73,sportskeeda,sportskeeda,"['Sports', 'Entertainment']","[17, 4]",[1762074000],,500,50,False,IN,2025-11-02 09:00:00,2025-11-02 09:00:00
+74,tata sierra price,tata sierra price,"['Autos and Vehicles', 'Shopping']","[1, 16]",[1762008000],,2000,50,False,IN,2025-11-01 14:40:00,2025-11-01 14:40:00
+75,yahoo cricket,yahoo cricket,['Sports'],[17],[1762075800],,500,50,False,IN,2025-11-02 09:30:00,2025-11-02 09:30:00
+76,santos vs fortaleza,santos vs fortaleza,['Sports'],[17],[1762020600],[1762072200],10000,900,True,IN,2025-11-01 18:10:00,2025-11-01 18:10:00
+77,skoda kushaq facelift,skoda kushaq facelift,"['Autos and Vehicles', 'Shopping']","[1, 16]",[1762021200],[1762071600],10000,600,True,IN,2025-11-01 18:20:00,2025-11-01 18:20:00
+78,टिम डेविड,टिम डविड,['Sports'],[17],[1762072200],[1762081800],2000,400,True,IN,2025-11-02 08:30:00,2025-11-02 08:30:00
+79,tulasi pooja 2025 in karnataka,tulasi pooja 2025 in karnataka,['Other'],[11],[1762000800],,2000,75,False,IN,2025-11-01 12:40:00,2025-11-01 12:40:00
+80,wpl,wpl,['Sports'],[17],[1762083600],,200,100,False,IN,2025-11-02 11:40:00,2025-11-02 11:40:00
+81,bulgaria vs cyprus,bulgaria vs cyprus,"['Sports', 'Entertainment']","[17, 4]",[1762065600],[1762082400],2000,200,True,IN,2025-11-02 06:40:00,2025-11-02 06:40:00
+82,निधि भानुशाली,निधि भानशाली,['Entertainment'],[4],[1762045800],[1762083600],2000,100,True,IN,2025-11-02 01:10:00,2025-11-02 01:10:00
+83,asia cup 2025,asia cup 2025,['Sports'],[17],[1762080000],,200,50,False,IN,2025-11-02 10:40:00,2025-11-02 10:40:00
+84,crystal palace vs brentford,crystal palace vs brentford,['Sports'],[17],[1762006200],[1762059000],10000,500,True,IN,2025-11-01 14:10:00,2025-11-01 14:10:00
+85,प्रधानमंत्री ग्रामीण आवास योजना,परधानमतरी गरामीण आवास योजना,['Law and Government'],[10],[1762049400],[1762084200],2000,75,True,IN,2025-11-02 02:10:00,2025-11-02 02:10:00
+86,real sociedad vs athletic club,real sociedad vs athletic club,['Sports'],[17],[1762015200],[1762061400],5000,500,True,IN,2025-11-01 16:40:00,2025-11-01 16:40:00
+87,brighton vs leeds united,brighton vs leeds united,['Sports'],[17],[1762006200],[1762054800],5000,400,True,IN,2025-11-01 14:10:00,2025-11-01 14:10:00
+88,napoli vs como,napoli vs como,['Sports'],[17],[1762014000],[1762057800],5000,600,True,IN,2025-11-01 16:20:00,2025-11-01 16:20:00
+89,mlb,mlb,['Sports'],[17],[1762045800],[1762061400],5000,200,True,IN,2025-11-02 01:10:00,2025-11-02 01:10:00
+90,ekadashi ka paran kab hai,ekadashi ka paran kab hai,['Hobbies and Leisure'],[8],[1762044600],[1762065600],10000,300,True,IN,2025-11-02 00:50:00,2025-11-02 00:50:00
+91,t20 world cup 2026 schedule,t20 world cup 2026 schedule,['Sports'],[17],[1762082400],,200,50,False,IN,2025-11-02 11:20:00,2025-11-02 11:20:00
+92,netweb technologies accounting change,netweb technologies accounting change,['Business and Finance'],[3],[1762009800],[1762044000],5000,600,True,IN,2025-11-01 15:10:00,2025-11-01 15:10:00
+93,venkateswara swamy temple stampede,venkateswara swamy temple stampede,['Other'],[11],[1761999000],[1762024800],10000,800,True,IN,2025-11-01 12:10:00,2025-11-01 12:10:00
+94,iberian lynx spain,iberian lynx spain,"['Entertainment', 'Hobbies and Leisure', 'Pets and Animals']","[4, 8, 13]",[1762023600],[1762081200],2000,100,True,IN,2025-11-01 19:00:00,2025-11-01 19:00:00
+95,mpsc,mpsc,['Entertainment'],[4],[1762070400],[1762077000],2000,300,True,IN,2025-11-02 08:00:00,2025-11-02 08:00:00
+96,india vs sa a unofficial test,india vs sa a unofficial test,['Sports'],[17],[1762060200],[1762083600],2000,50,True,IN,2025-11-02 05:10:00,2025-11-02 05:10:00
+97,pacers vs warriors,pacers vs warriors,['Sports'],[17],[1762038600],[1762065600],2000,300,True,IN,2025-11-01 23:10:00,2025-11-01 23:10:00
+98,varun chakravarthy,varun chakravarthy,"['Sports', 'Entertainment']","[17, 4]",[1762073400],[1762079400],1000,200,True,IN,2025-11-02 08:50:00,2025-11-02 08:50:00
+99,real madrid,real madrid,['Sports'],[17],[1762028400],[1762038000],10000,1000,True,IN,2025-11-01 20:20:00,2025-11-01 20:20:00
+100,tulsi mata aarti,tulsi mata aarti,['Hobbies and Leisure'],[8],[1761999000],[1762017000],20000,300,True,IN,2025-11-01 12:10:00,2025-11-01 12:10:00
+101,santos fc,santos fc,['Sports'],[17],[1762020600],[1762063200],2000,200,True,IN,2025-11-01 18:10:00,2025-11-01 18:10:00
+102,uidai aadhaar update,uidai aadhaar update,['Law and Government'],[10],[1762002600],[1762082400],2000,50,True,IN,2025-11-01 13:10:00,2025-11-01 13:10:00
+103,monaco vs paris fc,monaco vs paris fc,['Sports'],[17],[1762017600],[1762051200],2000,600,True,IN,2025-11-01 17:20:00,2025-11-01 17:20:00
+104,la liga,la liga,['Sports'],[17],[1762030200],[1762039800],10000,300,True,IN,2025-11-01 20:50:00,2025-11-01 20:50:00
+105,villarreal vs rayo vallecano,villarreal vs rayo vallecano,['Sports'],[17],[1761999000],[1762044000],10000,800,True,IN,2025-11-01 12:10:00,2025-11-01 12:10:00
+106,babar azam,babar azam,['Sports'],[17],[1762019400],[1762048800],10000,600,True,IN,2025-11-01 17:50:00,2025-11-01 17:50:00
+107,vitória sc vs benfica,vitoria sc vs benfica,['Sports'],[17],[1762026600],[1762061400],2000,200,True,IN,2025-11-01 19:50:00,2025-11-01 19:50:00
+108,जसप्रीत बुमराह,जसपरीत बमराह,"['Sports', 'Entertainment']","[17, 4]",[1762072200],[1762080600],500,50,True,IN,2025-11-02 08:30:00,2025-11-02 08:30:00
+109,fulham vs wolves,fulham vs wolves,['Sports'],[17],[1762006200],[1762051200],5000,400,True,IN,2025-11-01 14:10:00,2025-11-01 14:10:00
+110,veda krishnamurthy,veda krishnamurthy,['Sports'],[17],[1762078800],[1762081800],500,200,True,IN,2025-11-02 10:20:00,2025-11-02 10:20:00
+111,वरुण चक्रवर्ती,वरण चकरवरती,['Sports'],[17],[1762073400],[1762080600],500,75,True,IN,2025-11-02 08:50:00,2025-11-02 08:50:00
+112,mercor,mercor,['Business and Finance'],[3],[1762058400],[1762072200],1000,100,True,IN,2025-11-02 04:40:00,2025-11-02 04:40:00
+113,jdu,jdu,"['Law and Government', 'Politics']","[10, 14]",[1762047600],[1762066800],2000,75,True,IN,2025-11-02 01:40:00,2025-11-02 01:40:00
+114,real madrid vs valencia cf,real madrid vs valencia cf,['Sports'],[17],[1762027200],[1762059600],2000,200,True,IN,2025-11-01 20:00:00,2025-11-01 20:00:00
+115,lizaad williams,lizaad williams,['Sports'],[17],[1762009800],[1762024800],5000,1000,True,IN,2025-11-01 15:10:00,2025-11-01 15:10:00
+116,sengottaiyan,sengottaiyan,['Politics'],[14],[1762051200],[1762067400],1000,100,True,IN,2025-11-02 02:40:00,2025-11-02 02:40:00
+117,दक्षिण अफ्रीका बनाम पाकिस्तान,दकषिण अफरीका बनाम पाकिसतान,['Sports'],[17],[1762008000],[1762015800],10000,1000,True,IN,2025-11-01 14:40:00,2025-11-01 14:40:00
+118,ఆస్ట్రేలియా వర్సెస్ భారత్,ఆసటరలయ వరసస భరత,['Sports'],[17],[1762073400],[1762081200],500,75,True,IN,2025-11-02 08:50:00,2025-11-02 08:50:00
+119,2 november,2 november,['Entertainment'],[4],[1762044600],[1762066800],2000,50,True,IN,2025-11-02 00:50:00,2025-11-02 00:50:00
+120,jio,jio,['Technology'],[18],[1762073400],[1762075800],2000,75,True,IN,2025-11-02 08:50:00,2025-11-02 08:50:00
+121,china gold tax incentive,china gold tax incentive,['Business and Finance'],[3],[1761999600],[1762024800],5000,400,True,IN,2025-11-01 12:20:00,2025-11-01 12:20:00
+122,punjab vs goa,punjab vs goa,['Sports'],[17],[1761999000],[1762015200],5000,700,True,IN,2025-11-01 12:10:00,2025-11-01 12:10:00
+123,quinton de kock,quinton de kock,['Sports'],[17],[1762009800],[1762017000],10000,1000,True,IN,2025-11-01 15:10:00,2025-11-01 15:10:00
+124,garena free fire max redeem codes,garena free fire max redeem codes,['Games'],[6],[1762036800],[1762054800],2000,500,True,IN,2025-11-01 22:40:00,2025-11-01 22:40:00
+125,salman khan,salman khan,['Entertainment'],[4],[1762012800],[1762038600],5000,100,True,IN,2025-11-01 16:00:00,2025-11-01 16:00:00
+126,phillip hughes,phillip hughes,['Sports'],[17],[1762079400],[1762083000],200,50,True,IN,2025-11-02 10:30:00,2025-11-02 10:30:00
+127,auxerre vs marseille,auxerre vs marseille,['Sports'],[17],[1762029600],[1762056000],1000,200,True,IN,2025-11-01 20:40:00,2025-11-01 20:40:00
+128,pistons vs mavericks,pistons vs mavericks,['Sports'],[17],[1762051200],[1762066200],1000,100,True,IN,2025-11-02 02:40:00,2025-11-02 02:40:00
+129,હવામાન,હવામાન,['Other'],[11],[1762049400],[1762053600],5000,75,True,IN,2025-11-02 02:10:00,2025-11-02 02:10:00
+130,पीएम किसान 21वीं किस्त,पीएम किसान 21वी किसत,['Law and Government'],[10],[1762040400],[1762073400],2000,75,True,IN,2025-11-01 23:40:00,2025-11-01 23:40:00
+131,voter,voter,['Politics'],[14],[1762066800],[1762071000],1000,100,True,IN,2025-11-02 07:00:00,2025-11-02 07:00:00
+132,dewald brevis,dewald brevis,['Sports'],[17],[1762009800],[1762015800],10000,1000,True,IN,2025-11-01 15:10:00,2025-11-01 15:10:00
+133,nigeria,nigeria,['Other'],[11],[1762050000],[1762069200],1000,50,True,IN,2025-11-02 02:20:00,2025-11-02 02:20:00
+134,ashnoor kaur,ashnoor kaur,['Entertainment'],[4],[1762012200],[1762035000],2000,100,True,IN,2025-11-01 15:50:00,2025-11-01 15:50:00
+135,kartiki ekadashi,kartiki ekadashi,['Hobbies and Leisure'],[8],[1762051800],[1762069200],1000,50,True,IN,2025-11-02 02:50:00,2025-11-02 02:50:00
+136,tamil nadu vs vidarbha,tamil nadu vs vidarbha,['Sports'],[17],[1761999000],[1762011600],5000,900,True,IN,2025-11-01 12:10:00,2025-11-01 12:10:00
+137,mammootty,mammootty,['Entertainment'],[4],[1762002600],[1762059600],2000,50,True,IN,2025-11-01 13:10:00,2025-11-01 13:10:00
+138,baahubali the box office collection,baahubali the box office collection,['Entertainment'],[4],[1762068600],[1762073400],1000,200,True,IN,2025-11-02 07:30:00,2025-11-02 07:30:00
+139,wwe smackdown live,wwe smackdown live,"['Sports', 'Entertainment']","[17, 4]",[1762019400],[1762056600],1000,100,True,IN,2025-11-01 17:50:00,2025-11-01 17:50:00
+140,air purifier,air purifier,"['Business and Finance', 'Hobbies and Leisure']","[3, 8]",[1762024800],[1762067400],1000,100,True,IN,2025-11-01 19:20:00,2025-11-01 19:20:00
+141,franco mastantuono,franco mastantuono,['Sports'],[17],[1762024800],[1762047000],1000,400,True,IN,2025-11-01 19:20:00,2025-11-01 19:20:00
+142,joão pedro,joao pedro,['Sports'],[17],[1762017600],[1762038600],1000,200,True,IN,2025-11-01 17:20:00,2025-11-01 17:20:00
+143,udinese vs atalanta,udinese vs atalanta,['Sports'],[17],[1762002600],[1762019400],2000,200,True,IN,2025-11-01 13:10:00,2025-11-01 13:10:00
+144,westpac,westpac,['Law and Government'],[10],[1762081200],[1762082400],200,75,True,IN,2025-11-02 11:00:00,2025-11-02 11:00:00
+145,star plus,star plus,['Entertainment'],[4],[1762002600],[1762017000],2000,300,True,IN,2025-11-01 13:10:00,2025-11-01 13:10:00
+146,salman ali agha,salman ali agha,['Sports'],[17],[1762019400],[1762024200],5000,1000,True,IN,2025-11-01 17:50:00,2025-11-01 17:50:00
+147,fc dallas vs vancouver,fc dallas vs vancouver,['Sports'],[17],[1762049400],[1762065000],500,75,True,IN,2025-11-02 02:10:00,2025-11-02 02:10:00
+148,corbin bosch,corbin bosch,['Other'],[11],[1762015200],[1762019400],5000,1000,True,IN,2025-11-01 16:40:00,2025-11-01 16:40:00
+149,rinku singh,rinku singh,"['Sports', 'Entertainment']","[17, 4]",[1762069200],[1762071000],1000,400,True,IN,2025-11-02 07:40:00,2025-11-02 07:40:00
+150,interstellar comet 3i atlas nasa,interstellar comet 3i atlas nasa,['Science'],[15],[1762045200],[1762053000],1000,500,True,IN,2025-11-02 01:00:00,2025-11-02 01:00:00
+151,ligue 1,ligue 1,['Sports'],[17],[1762018800],[1762027800],2000,500,True,IN,2025-11-01 17:40:00,2025-11-01 17:40:00
+152,bucks vs kings,bucks vs kings,['Sports'],[17],[1762032000],[1762050600],500,200,True,IN,2025-11-01 21:20:00,2025-11-01 21:20:00
+153,wwe,wwe,['Sports'],[17],[1762036200],[1762054200],500,75,True,IN,2025-11-01 22:30:00,2025-11-01 22:30:00
+154,anant singh news,anant singh news,['Law and Government'],[10],[1762038000],[1762060200],500,50,True,IN,2025-11-01 23:00:00,2025-11-01 23:00:00
+155,manchester united f.c.,manchester united f.c.,"['Sports', 'Entertainment']","[17, 4]",[1762011600],[1762020000],2000,300,True,IN,2025-11-01 15:40:00,2025-11-01 15:40:00
+156,dc,dc,['Law and Government'],[10],[1762002600],[1762057800],1000,50,True,IN,2025-11-01 13:10:00,2025-11-01 13:10:00
+157,rrb ntpc apply,rrb ntpc apply,"['Jobs and Education', 'Law and Government']","[9, 10]",[1762062000],[1762069800],500,50,True,IN,2025-11-02 05:40:00,2025-11-02 05:40:00
+158,dev deepawali 2025,dev deepawali 2025,['Hobbies and Leisure'],[8],[1762000200],[1762022400],2000,50,True,IN,2025-11-01 12:30:00,2025-11-01 12:30:00
+159,zee tv,zee tv,['Entertainment'],[4],[1762008000],[1762017000],2000,300,True,IN,2025-11-01 14:40:00,2025-11-01 14:40:00
+160,main manto nahi hoon,main manto nahi hoon,['Entertainment'],[4],[1762040400],[1762050600],500,400,True,IN,2025-11-01 23:40:00,2025-11-01 23:40:00
+161,where to watch al-nassr vs al feiha,where to watch al-nassr vs al feiha,['Sports'],[17],[1762018800],[1762029600],1000,300,True,IN,2025-11-01 17:40:00,2025-11-01 17:40:00
+162,celtics vs rockets,celtics vs rockets,['Sports'],[17],[1762047600],[1762057800],500,100,True,IN,2025-11-02 01:40:00,2025-11-02 01:40:00
+163,openai news today,openai news today,['Business and Finance'],[3],[1762061400],[1762068000],500,50,True,IN,2025-11-02 05:30:00,2025-11-02 05:30:00
+164,jannik sinner,jannik sinner,['Sports'],[17],[1762015200],[1762019400],2000,900,True,IN,2025-11-01 16:40:00,2025-11-01 16:40:00
+165,annamalai bjp,annamalai bjp,"['Politics', 'Law and Government']","[14, 10]",[1762069800],[1762073400],200,75,True,IN,2025-11-02 07:50:00,2025-11-02 07:50:00
+166,crypto exchange binance,crypto exchange binance,['Business and Finance'],[3],[1762050600],[1762054800],500,400,True,IN,2025-11-02 02:30:00,2025-11-02 02:30:00
+167,तुळशी विवाह,तळशी विवाह,['Hobbies and Leisure'],[8],[1762048800],[1762084200],500,50,True,IN,2025-11-02 02:00:00,2025-11-02 02:00:00
+168,bigg boss tamil season 9,bigg boss tamil season 9,['Entertainment'],[4],[1762013400],[1762044000],1000,75,True,IN,2025-11-01 16:10:00,2025-11-01 16:10:00
+169,dhanush,dhanush,['Entertainment'],[4],[1762016400],[1762038000],1000,50,True,IN,2025-11-01 17:00:00,2025-11-01 17:00:00
+170,pranav mohanlal dies irae,pranav mohanlal dies irae,['Entertainment'],[4],[1762066200],[1762070400],500,75,True,IN,2025-11-02 06:50:00,2025-11-02 06:50:00
+171,hsc exam time table 2026,hsc exam time table 2026,['Jobs and Education'],[9],[1762041600],[1762048200],500,800,True,IN,2025-11-02 00:00:00,2025-11-02 00:00:00
+172,ignou admit card,ignou admit card,['Jobs and Education'],[9],[1762010400],[1762020000],1000,200,True,IN,2025-11-01 15:20:00,2025-11-01 15:20:00
+173,dulquer salmaan,dulquer salmaan,['Entertainment'],[4],[1762016400],[1762037400],1000,75,True,IN,2025-11-01 17:00:00,2025-11-01 17:00:00
+174,एसएससी सीएचएसएल,एसएससी सीएचएसएल,"['Jobs and Education', 'Law and Government']","[9, 10]",[1762011000],[1762035600],1000,100,True,IN,2025-11-01 15:30:00,2025-11-01 15:30:00
+175,epic games,epic games,['Games'],[6],[1762032000],[1762043400],500,200,True,IN,2025-11-01 21:20:00,2025-11-01 21:20:00
+176,álvaro carreras,alvaro carreras,['Sports'],[17],[1762033800],[1762047000],500,400,True,IN,2025-11-01 21:50:00,2025-11-01 21:50:00
+177,bajaj,bajaj,['Autos and Vehicles'],[1],[1762054800],[1762060800],500,50,True,IN,2025-11-02 03:40:00,2025-11-02 03:40:00
+178,bigg boss kannada,bigg boss kannada,['Entertainment'],[4],[1762070400],[1762073400],200,75,True,IN,2025-11-02 08:00:00,2025-11-02 08:00:00
+179,monterrey vs tigres uanl,monterrey vs tigres uanl,['Sports'],[17],[1762048800],[1762056000],200,100,True,IN,2025-11-02 02:00:00,2025-11-02 02:00:00
+180,aus वि ind,aus वि ind,['Sports'],[17],[1762072200],[1762075200],200,50,True,IN,2025-11-02 08:30:00,2025-11-02 08:30:00
+181,real madrid match,real madrid match,['Sports'],[17],[1762027800],[1762036800],500,400,True,IN,2025-11-01 20:10:00,2025-11-01 20:10:00
+182,it movie,it movie,['Entertainment'],[4],[1762011000],[1762037400],1000,50,True,IN,2025-11-01 15:30:00,2025-11-01 15:30:00
+183,liam hemsworth,liam hemsworth,['Entertainment'],[4],[1762022400],[1762034400],500,100,True,IN,2025-11-01 18:40:00,2025-11-01 18:40:00
+184,तुला मासिक राशिफल,तला मासिक राशिफल,['Entertainment'],[4],[1762024800],[1762047000],500,75,True,IN,2025-11-01 19:20:00,2025-11-01 19:20:00
+185,viral video,viral video,['Law and Government'],[10],[1762020600],[1762046400],500,50,True,IN,2025-11-01 18:10:00,2025-11-01 18:10:00
+186,jogi ramesh,jogi ramesh,"['Law and Government', 'Politics']","[10, 14]",[1762053000],[1762059600],200,75,True,IN,2025-11-02 03:10:00,2025-11-02 03:10:00
+187,ajax vs heerenveen,ajax vs heerenveen,['Sports'],[17],[1762009200],[1762020600],1000,100,True,IN,2025-11-01 15:00:00,2025-11-01 15:00:00
+188,premier league stats,premier league stats,['Sports'],[17],[1762012800],[1762047000],1000,50,True,IN,2025-11-01 16:00:00,2025-11-01 16:00:00
+189,kunickaa sadanand,kunickaa sadanand,['Entertainment'],[4],[1762012800],[1762027200],1000,100,True,IN,2025-11-01 16:00:00,2025-11-01 16:00:00
+190,बाबर आज़म,बाबर आजम,['Sports'],[17],[1762019400],[1762051200],500,50,True,IN,2025-11-01 17:50:00,2025-11-01 17:50:00
+191,bihar election 2025 result date,bihar election 2025 result date,['Politics'],[14],[1762030200],[1762058400],500,50,True,IN,2025-11-01 20:50:00,2025-11-01 20:50:00
+192,série a,serie a,['Sports'],[17],[1762026600],[1762038600],500,100,True,IN,2025-11-01 19:50:00,2025-11-01 19:50:00
+193,aamir khan,aamir khan,['Entertainment'],[4],[1762026000],[1762067400],500,75,True,IN,2025-11-01 19:40:00,2025-11-01 19:40:00
+194,rb leipzig vs vfb stuttgart,rb leipzig vs vfb stuttgart,['Sports'],[17],[1762004400],[1762039800],500,100,True,IN,2025-11-01 13:40:00,2025-11-01 13:40:00
+195,chronicle,chronicle,['Climate'],[20],[1762066800],[1762070400],200,50,True,IN,2025-11-02 07:00:00,2025-11-02 07:00:00
+196,galatasaray vs trabzonspor,galatasaray vs trabzonspor,['Sports'],[17],[1762014000],[1762026600],500,75,True,IN,2025-11-01 16:20:00,2025-11-01 16:20:00
+197,mohammad nawaz,mohammad nawaz,['Sports'],[17],[1762014000],[1762015800],2000,1000,True,IN,2025-11-01 16:20:00,2025-11-01 16:20:00
+198,aus વિ. ind,aus વિ. ind,['Sports'],[17],[1762071600],[1762074000],200,50,True,IN,2025-11-02 08:20:00,2025-11-02 08:20:00
+199,milind kumar,milind kumar,['Sports'],[17],[1762000800],[1762005000],2000,1000,True,IN,2025-11-01 12:40:00,2025-11-01 12:40:00
+200,iga świątek,iga swiatek,['Other'],[11],[1762010400],[1762022400],1000,100,True,IN,2025-11-01 15:20:00,2025-11-01 15:20:00
+201,zee marathi,zee marathi,['Entertainment'],[4],[1762002600],[1762013400],1000,200,True,IN,2025-11-01 13:10:00,2025-11-01 13:10:00
+202,nicki nicole,nicki nicole,['Entertainment'],[4],[1762027800],[1762038600],500,100,True,IN,2025-11-01 20:10:00,2025-11-01 20:10:00
+203,আজকের আবহাওয়া,আজকের আবহাওযা,['Climate'],[20],[1762045800],[1762053000],200,100,True,IN,2025-11-02 01:10:00,2025-11-02 01:10:00
+204,saba azad,saba azad,['Entertainment'],[4],[1762003200],[1762044600],500,75,True,IN,2025-11-01 13:20:00,2025-11-01 13:20:00
+205,arda güler,arda guler,['Sports'],[17],[1762030800],[1762039800],200,200,True,IN,2025-11-01 21:00:00,2025-11-01 21:00:00
+206,november 2,november 2,['Other'],[11],[1762048200],[1762055400],500,75,True,IN,2025-11-02 01:50:00,2025-11-02 01:50:00
+207,amit baghel,amit baghel,['Law and Government'],[10],[1762005600],[1762033200],500,75,True,IN,2025-11-01 14:00:00,2025-11-01 14:00:00
+208,lucas bergvall,lucas bergvall,['Other'],[11],[1762018200],[1762026000],500,100,True,IN,2025-11-01 17:30:00,2025-11-01 17:30:00
+209,simplified gst registration scheme,simplified gst registration scheme,['Law and Government'],[10],[1762006800],[1762012800],1000,200,True,IN,2025-11-01 14:20:00,2025-11-01 14:20:00
+210,harry potter,harry potter,['Entertainment'],[4],[1762012800],[1762019400],1000,50,True,IN,2025-11-01 16:00:00,2025-11-01 16:00:00
+211,filmy,filmy,['Entertainment'],[4],[1761998400],[1762011600],1000,50,True,IN,2025-11-01 12:00:00,2025-11-01 12:00:00
+212,millie bobby brown,millie bobby brown,['Entertainment'],[4],[1762029600],[1762084200],200,50,True,IN,2025-11-01 20:40:00,2025-11-01 20:40:00
+213,neymar,neymar,['Sports'],[17],[1762026000],[1762035600],200,100,True,IN,2025-11-01 19:40:00,2025-11-01 19:40:00
+214,anushka shetty,anushka shetty,['Entertainment'],[4],[1762024200],[1762040400],200,50,True,IN,2025-11-01 19:10:00,2025-11-01 19:10:00
+215,lokah chapter 2 release date,lokah chapter 2 release date,['Entertainment'],[4],[1762024800],[1762035000],200,100,True,IN,2025-11-01 19:20:00,2025-11-01 19:20:00
+216,ground zero,ground zero,['Climate'],[20],[1762006800],[1762016400],1000,75,True,IN,2025-11-01 14:20:00,2025-11-01 14:20:00
+217,vitol,vitol,['Business and Finance'],[3],[1762062000],[1762065000],200,75,True,IN,2025-11-02 05:40:00,2025-11-02 05:40:00
+218,inicet nov 2025,inicet nov 2025,['Jobs and Education'],[9],[1762005000],[1762012200],1000,75,True,IN,2025-11-01 13:50:00,2025-11-01 13:50:00
+219,rma,rma,['Other'],[11],[1762028400],[1762036200],200,200,True,IN,2025-11-01 20:20:00,2025-11-01 20:20:00
+220,heidenheim vs eintracht frankfurt,heidenheim vs eintracht frankfurt,['Sports'],[17],[1762008600],[1762049400],500,100,True,IN,2025-11-01 14:50:00,2025-11-01 14:50:00
+221,शाहीन अफरीदी,शाहीन अफरीदी,['Sports'],[17],[1762009200],[1762015800],500,100,True,IN,2025-11-01 15:00:00,2025-11-01 15:00:00
+222,rjd,rjd,['Politics'],[14],[1762048800],[1762061400],200,50,True,IN,2025-11-02 02:00:00,2025-11-02 02:00:00
+223,8वें वेतन आयोग सैलरी,8व वतन आयोग सलरी,['Law and Government'],[10],[1762037400],[1762045200],200,200,True,IN,2025-11-01 22:50:00,2025-11-01 22:50:00
+224,nicolas jackson,nicolas jackson,['Sports'],[17],[1762021200],[1762027200],500,100,True,IN,2025-11-01 18:20:00,2025-11-01 18:20:00
+225,chicago vs philadelphia,chicago vs philadelphia,['Sports'],[17],[1762041000],[1762047600],200,100,True,IN,2025-11-01 23:50:00,2025-11-01 23:50:00
+226,alexander bublik,alexander bublik,['Sports'],[17],[1762005000],[1762011000],500,100,True,IN,2025-11-01 13:50:00,2025-11-01 13:50:00
+227,vijay tv,vijay tv,['Entertainment'],[4],[1762002600],[1762012200],500,100,True,IN,2025-11-01 13:10:00,2025-11-01 13:10:00
+228,bbc,bbc,['Other'],[11],[1762040400],[1762063200],200,75,True,IN,2025-11-01 23:40:00,2025-11-01 23:40:00
+229,anu malik,anu malik,['Entertainment'],[4],[1762014600],[1762020000],500,75,True,IN,2025-11-01 16:30:00,2025-11-01 16:30:00
+230,bihar election,bihar election,['Other'],[11],[1762055400],[1762059000],200,50,True,IN,2025-11-02 03:50:00,2025-11-02 03:50:00
+231,kyunki saas bhi kabhi bahu thi,kyunki saas bhi kabhi bahu thi,['Entertainment'],[4],[1762031400],[1762035600],200,400,True,IN,2025-11-01 21:10:00,2025-11-01 21:10:00
+232,premier league table,premier league table,['Sports'],[17],[1762016400],[1762020000],500,100,True,IN,2025-11-01 17:00:00,2025-11-01 17:00:00
+233,paresh rawal,paresh rawal,['Entertainment'],[4],[1762015200],[1762031400],500,50,True,IN,2025-11-01 16:40:00,2025-11-01 16:40:00
+234,indian idol,indian idol,['Entertainment'],[4],[1762008000],[1762014000],500,75,True,IN,2025-11-01 14:40:00,2025-11-01 14:40:00
+235,सोना,सोना,['Business and Finance'],[3],[1762046400],[1762051200],200,50,True,IN,2025-11-02 01:20:00,2025-11-02 01:20:00
+236,viktor gyökeres,viktor gyokeres,['Sports'],[17],[1762012800],[1762015800],500,200,True,IN,2025-11-01 16:00:00,2025-11-01 16:00:00
+237,star maa,star maa,['Other'],[11],[1762003200],[1762013400],500,75,True,IN,2025-11-01 13:20:00,2025-11-01 13:20:00
+238,riju biswas,riju biswas,['Entertainment'],[4],[1762024800],[1762034400],200,50,True,IN,2025-11-01 19:20:00,2025-11-01 19:20:00
+239,elena rybakina,elena rybakina,['Sports'],[17],[1762015800],[1762020600],500,75,True,IN,2025-11-01 16:50:00,2025-11-01 16:50:00
+240,benjamin šeško,benjamin sesko,['Sports'],[17],[1762008000],[1762014000],500,75,True,IN,2025-11-01 14:40:00,2025-11-01 14:40:00
+241,diego gómez,diego gomez,['Sports'],[17],[1762015800],[1762020000],200,100,True,IN,2025-11-01 16:50:00,2025-11-01 16:50:00
+242,etv,etv,['Other'],[11],[1762009200],[1762014000],500,75,True,IN,2025-11-01 15:00:00,2025-11-01 15:00:00
+243,uniraj,uniraj,['Jobs and Education'],[9],[1762000800],[1762008600],500,50,True,IN,2025-11-01 12:40:00,2025-11-01 12:40:00
+244,arjun tendulkar,arjun tendulkar,"['Sports', 'Entertainment']","[17, 4]",[1761999600],[1762005600],500,50,True,IN,2025-11-01 12:20:00,2025-11-01 12:20:00
+245,venkateswara swamy,venkateswara swamy,['Other'],[11],[1762044000],[1762050000],200,50,True,IN,2025-11-02 00:40:00,2025-11-02 00:40:00
+246,gta 6,gta 6,"['Games', 'Technology']","[6, 18]",[1762045200],[1762049400],100,100,True,IN,2025-11-02 01:00:00,2025-11-02 01:00:00
+247,flamengo vs sport,flamengo vs sport,['Sports'],[17],[1762048800],[1762051800],100,100,True,IN,2025-11-02 02:00:00,2025-11-02 02:00:00
+248,the witcher season 5 release date,the witcher season 5 release date,['Entertainment'],[4],[1762028400],[1762038600],200,50,True,IN,2025-11-01 20:20:00,2025-11-01 20:20:00
+249,aaryan movie tamil,aaryan movie tamil,['Entertainment'],[4],[1762018200],[1762023600],200,50,True,IN,2025-11-01 17:30:00,2025-11-01 17:30:00
+250,andhrajyothy,andhrajyothy,['Law and Government'],[10],[1762042200],[1762047600],100,50,True,IN,2025-11-02 00:10:00,2025-11-02 00:10:00
+251,tv9 kannada,tv9 kannada,['Autos and Vehicles'],[1],[1762008000],[1762012200],200,100,True,IN,2025-11-01 14:40:00,2025-11-01 14:40:00
+252,swara bhaskar,swara bhaskar,['Entertainment'],[4],[1762012800],[1762017000],200,100,True,IN,2025-11-01 16:00:00,2025-11-01 16:00:00
+253,fpl,fpl,['Sports'],[17],[1762012200],[1762036200],200,50,True,IN,2025-11-01 15:50:00,2025-11-01 15:50:00
+254,dj,dj,['Entertainment'],[4],[1762044600],[1762048200],200,50,True,IN,2025-11-02 00:50:00,2025-11-02 00:50:00
+255,exercise,exercise,['Law and Government'],[10],[1762047600],[1762051200],100,100,True,IN,2025-11-02 01:40:00,2025-11-02 01:40:00
+256,juventus fc,juventus fc,['Sports'],[17],[1762029000],[1762033800],200,100,True,IN,2025-11-01 20:30:00,2025-11-01 20:30:00
+257,souls day,souls day,['Other'],[11],[1762054200],[1762056600],100,50,True,IN,2025-11-02 03:30:00,2025-11-02 03:30:00
+258,vijay sethupathi,vijay sethupathi,['Entertainment'],[4],[1762017000],[1762034400],200,50,True,IN,2025-11-01 17:10:00,2025-11-01 17:10:00
+259,delhi temperature,delhi temperature,['Climate'],[20],[1762035600],[1762040400],100,75,True,IN,2025-11-01 22:20:00,2025-11-01 22:20:00
+260,tom bischof,tom bischof,['Other'],[11],[1762021200],[1762025400],200,75,True,IN,2025-11-01 18:20:00,2025-11-01 18:20:00
+261,sony sab,sony sab,['Entertainment'],[4],[1762009800],[1762013400],200,75,True,IN,2025-11-01 15:10:00,2025-11-01 15:10:00
+262,shahid kapoor,shahid kapoor,['Entertainment'],[4],[1762030200],[1762036200],100,50,True,IN,2025-11-01 20:50:00,2025-11-01 20:50:00
+263,elliot anderson,elliot anderson,['Sports'],[17],[1762011600],[1762015200],200,75,True,IN,2025-11-01 15:40:00,2025-11-01 15:40:00
+264,hrithik roshan,hrithik roshan,['Entertainment'],[4],[1762004400],[1762006800],500,100,True,IN,2025-11-01 13:40:00,2025-11-01 13:40:00
+265,fc st. pauli vs mönchengladbach,fc st. pauli vs monchengladbach,['Sports'],[17],[1762008600],[1762012200],200,75,True,IN,2025-11-01 14:50:00,2025-11-01 14:50:00
+266,true detective,true detective,['Entertainment'],[4],[1762030800],[1762038000],100,50,True,IN,2025-11-01 21:00:00,2025-11-01 21:00:00
+267,jubin nautiyal,jubin nautiyal,['Other'],[11],[1762024200],[1762028400],100,50,True,IN,2025-11-01 19:10:00,2025-11-01 19:10:00
+268,first president of india,first president of india,['Law and Government'],[10],[1762011600],[1762015800],200,50,True,IN,2025-11-01 15:40:00,2025-11-01 15:40:00
+269,yami gautam,yami gautam,['Entertainment'],[4],[1762027200],[1762033200],200,50,True,IN,2025-11-01 20:00:00,2025-11-01 20:00:00
+270,sony tv,sony tv,"['Shopping', 'Technology']","[16, 18]",[1762009200],[1762012200],200,75,True,IN,2025-11-01 15:00:00,2025-11-01 15:00:00
+271,google pixel 9,google pixel 9,['Technology'],[18],[1762032600],[1762041000],100,100,True,IN,2025-11-01 21:30:00,2025-11-01 21:30:00
+272,euphoria,euphoria,['Entertainment'],[4],[1762025400],[1762029600],100,50,True,IN,2025-11-01 19:30:00,2025-11-01 19:30:00
+273,taj mahal,taj mahal,"['Travel and Transportation', 'Entertainment']","[19, 4]",[1762030200],[1762034400],100,100,True,IN,2025-11-01 20:50:00,2025-11-01 20:50:00
+274,hii,hii,"['Law and Government', 'Business and Finance']","[10, 3]",[1762050000],[1762051800],100,50,True,IN,2025-11-02 02:20:00,2025-11-02 02:20:00
+275,kantara chapter 2,kantara chapter 2,['Entertainment'],[4],[1762027200],[1762031400],200,50,True,IN,2025-11-01 20:00:00,2025-11-01 20:00:00
+276,nicolò savona,nicolo savona,['Sports'],[17],[1762014600],[1762017600],200,50,True,IN,2025-11-01 16:30:00,2025-11-01 16:30:00
+277,china,china,['Law and Government'],[10],[1762038000],[1762041000],100,75,True,IN,2025-11-01 23:00:00,2025-11-01 23:00:00
+278,download youtube video,download youtube video,['Entertainment'],[4],[1762042800],[1762044000],100,100,True,IN,2025-11-02 00:20:00,2025-11-02 00:20:00
+279,huda mustafa,huda mustafa,['Entertainment'],[4],[1762030200],[1762031400],100,100,True,IN,2025-11-01 20:50:00,2025-11-01 20:50:00

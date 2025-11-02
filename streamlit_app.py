@@ -18,14 +18,17 @@ normalized_trend_kw = [trend.normalized_keyword for trend in trends]
 trend_topics_names = [trend.topic_names for trend in trends]
 trend_topics_id = [trend.topics for trend in trends]
 trend_started_tmstmp = [trend.started_timestamp for trend in trends]
+trend_ended_tmstmp = [trend.ended_timestamp for trend in trends]
 trend_volume = [trend.volume for trend in trends]
 trend_volume_growth_pct = [trend.volume_growth_pct for trend in trends]
 trend_is_finished = [trend.is_trend_finished for trend in trends]
 trend_geo = [trend.geo for trend in trends]
 
-final_data = list(zip(trend_kw,normalized_trend_kw,trend_topics_names,trend_topics_id,trend_started_tmstmp,trend_volume,trend_volume_growth_pct,trend_is_finished,trend_geo))
-final_columns = ["Keyword","Normalized Keyword","Topic Name","Topic ID","Started Timestamp","Volume","Volume Growth %","Is Finished","Geography"]
+final_data = list(zip(trend_kw,normalized_trend_kw,trend_topics_names,trend_topics_id,trend_started_tmstmp,trend_ended_tmstmp,trend_volume,trend_volume_growth_pct,trend_is_finished,trend_geo))
+final_columns = ["Keyword","Normalized Keyword","Topic Name","Topic ID","Started Timestamp","Ended Timestamp","Volume","Volume Growth %","Is Finished","Geography"]
 trending_df = pd.DataFrame(final_data, columns=final_columns)
+trending_df["Start Time"] = pd.to_datetime(trending_df['Started Timestamp'].map(lambda x: x[0]).astype(int), unit='s')
+trending_df["End Time"] = pd.to_datetime(trending_df['Started Timestamp'].map(lambda x: x[0] if x != None else x).astype(int), unit='s')
 trending_df.to_csv("data/trending_df.csv")
 params = {
   "engine": "google",
